@@ -1,4 +1,11 @@
+![Banner](screenshots/repo_banner.png)
+
 # Comix Zone — Arabic Localization & Assembly Enhancements
+
+[![Release](https://img.shields.io/github/v/release/gn754061-design/comix-zone-arabic?label=Download%20BPS%20Patch&color=blue)](https://github.com/gn754061-design/comix-zone-arabic/releases/latest)
+[![Platform](https://img.shields.io/badge/Platform-Sega%20Mega%20Drive-informational.svg)]()
+[![Language: Arabic](https://img.shields.io/badge/Language-Arabic%20%D8%A7%D9%84%D8%B9%D8%B1%D8%A8%D9%8A%D8%A9-gold.svg)]()
+[![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
 تعريب متكامل وهندسة عكسية للعبة **Comix Zone** لجهاز **Sega Genesis / Mega Drive**، متضمناً خط بكسل عربي عالي الدقة، نظام حفظ تقدم اللعبة (SRAM Auto-Save)، وتعديلات تجميعية دقيقة لمعالج Motorola 68000 لتحسين توازن اللعبة وسلاسة التجربة.
 
