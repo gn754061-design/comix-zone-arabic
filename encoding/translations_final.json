@@ -1,0 +1,4382 @@
+[
+  {
+    "address": "0x1C831C",
+    "translation": "انتبه",
+    "shaped": "ﻪﺒﺘﻧﺍ"
+  },
+  {
+    "address": "0x1C8326",
+    "translation": "يا سكيتش!",
+    "shaped": "!ﺶﺘﻴﻜﺳ ﺎﻳ"
+  },
+  {
+    "address": "0x1C8330",
+    "translation": "هيا بنا",
+    "shaped": "ﺎﻨﺑ ﺎﻴﻫ"
+  },
+  {
+    "address": "0x1C833A",
+    "translation": "نتحرك",
+    "shaped": "ﻙﺮﺤﺘﻧ"
+  },
+  {
+    "address": "0x1C8344",
+    "translation": "ما الذي تدبرونه",
+    "shaped": "ﻪﻧﻭﺮﺑﺪﺗ ﻱﺬﻟﺍ ﺎﻣ"
+  },
+  {
+    "address": "0x1C8351",
+    "translation": "تنتظره؟",
+    "shaped": "؟ﻩﺮﻈﺘﻨﺗ"
+  },
+  {
+    "address": "0x1C8360",
+    "translation": "ما هذا",
+    "shaped": "ﺍﺬﻫ ﺎﻣ"
+  },
+  {
+    "address": "0x1C836C",
+    "translation": "الصوت؟",
+    "shaped": "؟ﺕﻮﺼﻟﺍ"
+  },
+  {
+    "address": "0x1C8374",
+    "translation": "أخرجني",
+    "shaped": "ﻲﻨﺟﺮﺧﺃ"
+  },
+  {
+    "address": "0x1C837F",
+    "translation": "من هنا!",
+    "shaped": "!ﺎﻨﻫ ﻦﻣ"
+  },
+  {
+    "address": "0x1C838A",
+    "translation": "أجل!",
+    "shaped": "!ﻞﺟﺃ"
+  },
+  {
+    "address": "0x1C8394",
+    "translation": "انتهت اللعبة",
+    "shaped": "ﺔﺒﻌﻠﻟﺍ ﺖﻬﺘﻧﺍ"
+  },
+  {
+    "address": "0x1C83A4",
+    "translation": "النهاية",
+    "shaped": "ﺔﻳﺎﻬﻨﻟﺍ"
+  },
+  {
+    "address": "0x1C83AE",
+    "translation": "هل هذه نهاية",
+    "shaped": "ﺔﻳﺎﻬﻧ ﻩﺬﻫ ﻞﻫ"
+  },
+  {
+    "address": "0x1C83BE",
+    "translation": "القصة؟",
+    "shaped": "؟ﺔﺼﻘﻟﺍ"
+  },
+  {
+    "address": "0x1C83CD",
+    "translation": "مدينة نيويورك، الحاضر",
+    "shaped": "ﺮﺿﺎﺤﻟﺍ ،ﻙﺭﻮﻳﻮﻴﻧ ﺔﻨﻳﺪﻣ"
+  },
+  {
+    "address": "0x1C83E8",
+    "translation": "انظر إلي يا سكيتش -- أنا مجرد رسمة!",
+    "shaped": "!ﺔﻤﺳﺭ ﺩﺮﺠﻣ ﺎﻧﺃ -- ﺶﺘﻴﻜﺳ ﺎﻳ ﻲﻟﺇ ﺮﻈﻧﺍ"
+  },
+  {
+    "address": "0x1C8412",
+    "translation": "لكنني سأتحرر قريباً...",
+    "shaped": "...ﺎﺒﻳﺮﻗ ﺭﺮﺤﺗﺄﺳ ﻲﻨﻨﻜﻟ"
+  },
+  {
+    "address": "0x1C8432",
+    "translation": "بمجرد أن تموت!",
+    "shaped": "!ﺕﻮﻤﺗ ﻥﺃ ﺩﺮﺠﻤﺑ"
+  },
+  {
+    "address": "0x1C844F",
+    "translation": "لا أستطيع قتلك هنا، لكن",
+    "shaped": "ﻦﻜﻟ ،ﺎﻨﻫ ﻚﻠﺘﻗ ﻊﻴﻄﺘﺳﺃ ﻻ"
+  },
+  {
+    "address": "0x1C846E",
+    "translation": "أعرف مكاناً مثالياً لذلك!",
+    "shaped": "!ﻚﻟﺬﻟ ﺎﻴﻟﺎﺜﻣ ﺎﻧﺎﻜﻣ ﻑﺮﻋﺃ"
+  },
+  {
+    "address": "0x1C8495",
+    "translation": "رحلة موفقة إلى الهلاك!",
+    "shaped": "!ﻙﻼﻬﻟﺍ ﻰﻟﺇ ﺔﻘﻓﻮﻣ ﺔﻠﺣﺭ"
+  },
+  {
+    "address": "0x1C84A9",
+    "translation": "ليس بهذه السرعة، يا مشاغب!",
+    "shaped": "!ﺐﻏﺎﺸﻣ ﺎﻳ ،ﺔﻋﺮﺴﻟﺍ ﻩﺬﻬﺑ ﺲﻴﻟ"
+  },
+  {
+    "address": "0x1C84C1",
+    "translation": "اللعبة لم تنته بعد",
+    "shaped": "ﺪﻌﺑ ﻪﺘﻨﺗ ﻢﻟ ﺔﺒﻌﻠﻟﺍ"
+  },
+  {
+    "address": "0x1C84DC",
+    "translation": "هيا، كان ذلك سهلاً جداً!",
+    "shaped": "!ﺍﺪﺟ ﻼﻬﺳ ﻚﻟﺫ ﻥﺎﻛ ،ﺎﻴﻫ"
+  },
+  {
+    "address": "0x1C8503",
+    "translation": "كنت أتمنى تحديا!",
+    "shaped": "!ﺎﻳﺪﺤﺗ ﻰﻨﻤﺗﺃ ﺖﻨﻛ"
+  },
+  {
+    "address": "0x1C8521",
+    "translation": "لنلعب المزيد إيه؟",
+    "shaped": "؟ﻪﻳﺇ ﺪﻳﺰﻤﻟﺍ ﺐﻌﻠﻨﻟ"
+  },
+  {
+    "address": "0x1C853D",
+    "translation": "آه الحرية أخيرا!",
+    "shaped": "!ﺍﺮﻴﺧﺃ ﺔﻳﺮﺤﻟﺍ ﻩﺁ"
+  },
+  {
+    "address": "0x1C854F",
+    "translation": "في هذا الجسد من لحم وعظم",
+    "shaped": "ﻢﻈﻋﻭ ﻢﺤﻟ ﻦﻣ ﺪﺴﺠﻟﺍ ﺍﺬﻫ ﻲﻓ"
+  },
+  {
+    "address": "0x1C8571",
+    "translation": "سأقلب هذا العالم رأساً على عقب!",
+    "shaped": "!ﺐﻘﻋ ﻰﻠﻋ ﺎﺳﺃﺭ ﻢﻟﺎﻌﻟﺍ ﺍﺬﻫ ﺐﻠﻗﺄﺳ"
+  },
+  {
+    "address": "0x1C8592",
+    "translation": "سعدت بمعرفتك، يا سكيتش تورنر!",
+    "shaped": "!ﺮﻧﺭﻮﺗ ﺶﺘﻴﻜﺳ ﺎﻳ ،ﻚﺘﻓﺮﻌﻤﺑ ﺕﺪﻌﺳ"
+  },
+  {
+    "address": "0x1C85B3",
+    "translation": "نجح سكيتش، ومات مورتوس",
+    "shaped": "ﺱﻮﺗﺭﻮﻣ ﺕﺎﻣﻭ ،ﺶﺘﻴﻜﺳ ﺢﺠﻧ"
+  },
+  {
+    "address": "0x1C85D7",
+    "translation": "لكن أليسا كذلك",
+    "shaped": "ﻚﻟﺬﻛ ﺎﺴﻴﻟﺃ ﻦﻜﻟ"
+  },
+  {
+    "address": "0x1C85EC",
+    "translation": "دمر كتابه الهزلي",
+    "shaped": "ﻲﻟﺰﻬﻟﺍ ﻪﺑﺎﺘﻛ ﺮﻣﺩ"
+  },
+  {
+    "address": "0x1C8606",
+    "translation": "هذه ليست نتيجة تستحق الاحتفال",
+    "shaped": "ﻝﺎﻔﺘﺣﻻﺍ ﻖﺤﺘﺴﺗ ﺔﺠﻴﺘﻧ ﺖﺴﻴﻟ ﻩﺬﻫ"
+  },
+  {
+    "address": "0x1C8633",
+    "translation": "هل سيطلق سكيتش الشر مرة أخرى",
+    "shaped": "ﻯﺮﺧﺃ ﺓﺮﻣ ﺮﺸﻟﺍ ﺶﺘﻴﻜﺳ ﻖﻠﻄﻴﺳ ﻞﻫ"
+  },
+  {
+    "address": "0x1C865E",
+    "translation": "ليعيش مغامرته مرة أخرى",
+    "shaped": "ﻯﺮﺧﺃ ﺓﺮﻣ ﻪﺗﺮﻣﺎﻐﻣ ﺶﻴﻌﻴﻟ"
+  },
+  {
+    "address": "0x1C867D",
+    "translation": "بالأمل في نهاية أفضل؟",
+    "shaped": "؟ﻞﻀﻓﺃ ﺔﻳﺎﻬﻧ ﻲﻓ ﻞﻣﻷﺎﺑ"
+  },
+  {
+    "address": "0x1C86A0",
+    "translation": "رسماً ممتعاً!",
+    "shaped": "!ﺎﻌﺘﻤﻣ ﺎﻤﺳﺭ"
+  },
+  {
+    "address": "0x1C86B1",
+    "translation": "نجح سكيتش",
+    "shaped": "ﺶﺘﻴﻜﺳ ﺢﺠﻧ"
+  },
+  {
+    "address": "0x1C86C5",
+    "translation": "وأليسا بطلته",
+    "shaped": "ﻪﺘﻠﻄﺑ ﺎﺴﻴﻟﺃﻭ"
+  },
+  {
+    "address": "0x1C86E1",
+    "translation": "قررت الانضمام إليه في عالمنا",
+    "shaped": "ﺎﻨﻤﻟﺎﻋ ﻲﻓ ﻪﻴﻟﺇ ﻡﺎﻤﻀﻧﻻﺍ ﺕﺭﺮﻗ"
+  },
+  {
+    "address": "0x1C8706",
+    "translation": "من أجل سكيتش، وأليسا، ورودكيل",
+    "shaped": "ﻞﻴﻛﺩﻭﺭﻭ ،ﺎﺴﻴﻟﺃﻭ ،ﺶﺘﻴﻜﺳ ﻞﺟﺃ ﻦﻣ"
+  },
+  {
+    "address": "0x1C8728",
+    "translation": "كان بداية جديدة",
+    "shaped": "ﺓﺪﻳﺪﺟ ﺔﻳﺍﺪﺑ ﻥﺎﻛ"
+  },
+  {
+    "address": "0x1C8743",
+    "translation": "ويا لها من بداية رائعة",
+    "shaped": "ﺔﻌﺋﺍﺭ ﺔﻳﺍﺪﺑ ﻦﻣ ﺎﻬﻟ ﺎﻳﻭ"
+  },
+  {
+    "address": "0x1C8763",
+    "translation": "",
+    "shaped": ""
+  },
+  {
+    "address": "0x1C876C",
+    "translation": "!@#!?!!",
+    "shaped": "!@#!?!!"
+  },
+  {
+    "address": "0x1C8776",
+    "translation": "شكراً جزيلاً!",
+    "shaped": "!ﻼﻳﺰﺟ ﺍﺮﻜﺷ"
+  },
+  {
+    "address": "0x1C8786",
+    "translation": "كان يجدر بي معرفة ذلك!",
+    "shaped": "!ﻚﻟﺫ ﺔﻓﺮﻌﻣ ﻲﺑ ﺭﺪﺠﻳ ﻥﺎﻛ"
+  },
+  {
+    "address": "0x1C879A",
+    "translation": "أحسنت صنعاً",
+    "shaped": "ﺎﻌﻨﺻ ﺖﻨﺴﺣﺃ"
+  },
+  {
+    "address": "0x1C87A4",
+    "translation": "يا تيرنر!",
+    "shaped": "!ﺮﻧﺮﻴﺗ ﺎﻳ"
+  },
+  {
+    "address": "0x1C87AE",
+    "translation": "في هذه الأثناء",
+    "shaped": "ﺀﺎﻨﺛﻷﺍ ﻩﺬﻫ ﻲﻓ"
+  },
+  {
+    "address": "0x1C87BE",
+    "translation": "فجأة!",
+    "shaped": "!ﺓﺄﺠﻓ"
+  },
+  {
+    "address": "0x1C87CA",
+    "translation": "فيما بعد",
+    "shaped": "ﺪﻌﺑ ﺎﻤﻴﻓ"
+  },
+  {
+    "address": "0x1C87D6",
+    "translation": "واصل التقدم!",
+    "shaped": "!ﻡﺪﻘﺘﻟﺍ ﻞﺻﺍﻭ"
+  },
+  {
+    "address": "0x1C87E4",
+    "translation": "مركز قيادة N.W.E.",
+    "shaped": ".N.W.E ﺓﺩﺎﻴﻗ ﺰﻛﺮﻣ"
+  },
+  {
+    "address": "0x1C87FA",
+    "translation": "نيويورك الحديثة",
+    "shaped": "ﺔﺜﻳﺪﺤﻟﺍ ﻙﺭﻮﻳﻮﻴﻧ"
+  },
+  {
+    "address": "0x1C880C",
+    "translation": "حي الموتى",
+    "shaped": "ﻰﺗﻮﻤﻟﺍ ﻲﺣ"
+  },
+  {
+    "address": "0x1C8820",
+    "translation": "حسناً لنرَ",
+    "shaped": "ﺮﻨﻟ ﺎﻨﺴﺣ"
+  },
+  {
+    "address": "0x1C8832",
+    "translation": "لديهم مخبأ",
+    "shaped": "ﺄﺒﺨﻣ ﻢﻬﻳﺪﻟ"
+  },
+  {
+    "address": "0x1C8840",
+    "translation": "في هذه المدينة",
+    "shaped": "ﺔﻨﻳﺪﻤﻟﺍ ﻩﺬﻫ ﻲﻓ"
+  },
+  {
+    "address": "0x1C884E",
+    "translation": "اعثر عليه!",
+    "shaped": "!ﻪﻴﻠﻋ ﺮﺜﻋﺍ"
+  },
+  {
+    "address": "0x1C8860",
+    "translation": "بسرعة!",
+    "shaped": "!ﺔﻋﺮﺴﺑ"
+  },
+  {
+    "address": "0x1C886A",
+    "translation": "من أنت؟",
+    "shaped": "؟ﺖﻧﺃ ﻦﻣ"
+  },
+  {
+    "address": "0x1C8878",
+    "translation": "صانعك",
+    "shaped": "ﻚﻌﻧﺎﺻ"
+  },
+  {
+    "address": "0x1C8884",
+    "translation": "غرافيس...",
+    "shaped": "...ﺲﻴﻓﺍﺮﻏ"
+  },
+  {
+    "address": "0x1C8890",
+    "translation": "هذا هو",
+    "shaped": "ﻮﻫ ﺍﺬﻫ"
+  },
+  {
+    "address": "0x1C8898",
+    "translation": "\"أرضنا\"!",
+    "shaped": "!\"ﺎﻨﺿﺭﺃ\""
+  },
+  {
+    "address": "0x1C88A6",
+    "translation": "اهدأ قليلاً",
+    "shaped": "ﻼﻴﻠﻗ ﺃﺪﻫﺍ"
+  },
+  {
+    "address": "0x1C88B8",
+    "translation": "يا ضخم!",
+    "shaped": "!ﻢﺨﺿ ﺎﻳ"
+  },
+  {
+    "address": "0x1C88C2",
+    "translation": "يا إلهي، هذا",
+    "shaped": "ﺍﺬﻫ ،ﻲﻬﻟﺇ ﺎﻳ"
+  },
+  {
+    "address": "0x1C88CF",
+    "translation": "حقيقي تماماً!",
+    "shaped": "!ﺎﻣﺎﻤﺗ ﻲﻘﻴﻘﺣ"
+  },
+  {
+    "address": "0x1C88DC",
+    "translation": "وهذه مجرد",
+    "shaped": "ﺩﺮﺠﻣ ﻩﺬﻫﻭ"
+  },
+  {
+    "address": "0x1C88ED",
+    "translation": "البداية!",
+    "shaped": "!ﺔﻳﺍﺪﺒﻟﺍ"
+  },
+  {
+    "address": "0x1C88FE",
+    "translation": "واو، أنا بارع",
+    "shaped": "ﻉﺭﺎﺑ ﺎﻧﺃ ،ﻭﺍﻭ"
+  },
+  {
+    "address": "0x1C890E",
+    "translation": "في هذا حقاً!",
+    "shaped": "!ﺎﻘﺣ ﺍﺬﻫ ﻲﻓ"
+  },
+  {
+    "address": "0x1C891E",
+    "translation": "توقف مكانك فوراً!",
+    "shaped": "!ﺍﺭﻮﻓ ﻚﻧﺎﻜﻣ ﻒﻗﻮﺗ"
+  },
+  {
+    "address": "0x1C8934",
+    "translation": "ولماذا أتوقف؟",
+    "shaped": "؟ﻒﻗﻮﺗﺃ ﺍﺫﺎﻤﻟﻭ"
+  },
+  {
+    "address": "0x1C8944",
+    "translation": "لا يوجد شيء",
+    "shaped": "ﺀﻲﺷ ﺪﺟﻮﻳ ﻻ"
+  },
+  {
+    "address": "0x1C8954",
+    "translation": "هنا!",
+    "shaped": "!ﺎﻨﻫ"
+  },
+  {
+    "address": "0x1C895C",
+    "translation": "أوه أظن",
+    "shaped": "ﻦﻇﺃ ﻩﻭﺃ"
+  },
+  {
+    "address": "0x1C8968",
+    "translation": "هناك",
+    "shaped": "ﻙﺎﻨﻫ"
+  },
+  {
+    "address": "0x1C8976",
+    "translation": "محاولة بائسة",
+    "shaped": "ﺔﺴﺋﺎﺑ ﺔﻟﻭﺎﺤﻣ"
+  },
+  {
+    "address": "0x1C8980",
+    "translation": "يا أحمق!",
+    "shaped": "!ﻖﻤﺣﺃ ﺎﻳ"
+  },
+  {
+    "address": "0x1C8988",
+    "translation": "هناك مدخل سري",
+    "shaped": "ﻱﺮﺳ ﻞﺧﺪﻣ ﻙﺎﻨﻫ"
+  },
+  {
+    "address": "0x1C8999",
+    "translation": "في هذا المكان",
+    "shaped": "ﻥﺎﻜﻤﻟﺍ ﺍﺬﻫ ﻲﻓ"
+  },
+  {
+    "address": "0x1C89AC",
+    "translation": "ما رأيك في",
+    "shaped": "ﻲﻓ ﻚﻳﺃﺭ ﺎﻣ"
+  },
+  {
+    "address": "0x1C89B6",
+    "translation": "تلك الفتحة؟",
+    "shaped": "؟ﺔﺤﺘﻔﻟﺍ ﻚﻠﺗ"
+  },
+  {
+    "address": "0x1C89C8",
+    "translation": "رودكيل",
+    "shaped": "ﻞﻴﻛﺩﻭﺭ"
+  },
+  {
+    "address": "0x1C89D2",
+    "translation": "يا صاحبي!",
+    "shaped": "!ﻲﺒﺣﺎﺻ ﺎﻳ"
+  },
+  {
+    "address": "0x1C89DC",
+    "translation": "تماسك،",
+    "shaped": "،ﻚﺳﺎﻤﺗ"
+  },
+  {
+    "address": "0x1C89EA",
+    "translation": "سأنقذك الآن!",
+    "shaped": "!ﻥﻵﺍ ﻙﺬﻘﻧﺄﺳ"
+  },
+  {
+    "address": "0x1C89F8",
+    "translation": "كم أنا سعيد",
+    "shaped": "ﺪﻴﻌﺳ ﺎﻧﺃ ﻢﻛ"
+  },
+  {
+    "address": "0x1C8A08",
+    "translation": "برؤيتك!",
+    "shaped": "!ﻚﺘﻳﺅﺮﺑ"
+  },
+  {
+    "address": "0x1C8A16",
+    "translation": "تعال هنا",
+    "shaped": "ﺎﻨﻫ ﻝﺎﻌﺗ"
+  },
+  {
+    "address": "0x1C8A20",
+    "translation": "يا صاحبي!",
+    "shaped": "!ﻲﺒﺣﺎﺻ ﺎﻳ"
+  },
+  {
+    "address": "0x1C8A26",
+    "translation": "ما الذي يحدث",
+    "shaped": "ﺙﺪﺤﻳ ﻱﺬﻟﺍ ﺎﻣ"
+  },
+  {
+    "address": "0x1C8A33",
+    "translation": "ماذا يجري؟",
+    "shaped": "؟ﻱﺮﺠﻳ ﺍﺫﺎﻣ"
+  },
+  {
+    "address": "0x1C8A3C",
+    "translation": "واو هذا حماسي!",
+    "shaped": "!ﻲﺳﺎﻤﺣ ﺍﺬﻫ ﻭﺍﻭ"
+  },
+  {
+    "address": "0x1C8A4C",
+    "translation": "ماذا لدينا",
+    "shaped": "ﺎﻨﻳﺪﻟ ﺍﺫﺎﻣ"
+  },
+  {
+    "address": "0x1C8A57",
+    "translation": "هنا؟",
+    "shaped": "؟ﺎﻨﻫ"
+  },
+  {
+    "address": "0x1C8A64",
+    "translation": "باب سري",
+    "shaped": "ﻱﺮﺳ ﺏﺎﺑ"
+  },
+  {
+    "address": "0x1C8A6F",
+    "translation": "ومفتاح تشغيل",
+    "shaped": "ﻞﻴﻐﺸﺗ ﺡﺎﺘﻔﻣﻭ"
+  },
+  {
+    "address": "0x1C8A7C",
+    "translation": "الأمر بديهي",
+    "shaped": "ﻲﻬﻳﺪﺑ ﺮﻣﻷﺍ"
+  },
+  {
+    "address": "0x1C8A85",
+    "translation": "للغاية!",
+    "shaped": "!ﺔﻳﺎﻐﻠﻟ"
+  },
+  {
+    "address": "0x1C8A94",
+    "translation": "القوة الغاشمة",
+    "shaped": "ﺔﻤﺷﺎﻐﻟﺍ ﺓﻮﻘﻟﺍ"
+  },
+  {
+    "address": "0x1C8AA2",
+    "translation": "هكذا هو الأمر",
+    "shaped": "ﺮﻣﻷﺍ ﻮﻫ ﺍﺬﻜﻫ"
+  },
+  {
+    "address": "0x1C8AB1",
+    "translation": "هذا يعجبني!",
+    "shaped": "!ﻲﻨﺒﺠﻌﻳ ﺍﺬﻫ"
+  },
+  {
+    "address": "0x1C8ABE",
+    "translation": "أنجزنا",
+    "shaped": "ﺎﻧﺰﺠﻧﺃ"
+  },
+  {
+    "address": "0x1C8AC7",
+    "translation": "المهمة",
+    "shaped": "ﺔﻤﻬﻤﻟﺍ"
+  },
+  {
+    "address": "0x1C8AD4",
+    "translation": "رائع! كلفني",
+    "shaped": "ﻲﻨﻔﻠﻛ !ﻊﺋﺍﺭ"
+  },
+  {
+    "address": "0x1C8AE2",
+    "translation": "بلا عناء!",
+    "shaped": "!ﺀﺎﻨﻋ ﻼﺑ"
+  },
+  {
+    "address": "0x1C8AEE",
+    "translation": "طبول يا مورتوس؟",
+    "shaped": "؟ﺱﻮﺗﺭﻮﻣ ﺎﻳ ﻝﻮﺒﻃ"
+  },
+  {
+    "address": "0x1C8B00",
+    "translation": "كيف ببعض",
+    "shaped": "ﺾﻌﺒﺑ ﻒﻴﻛ"
+  },
+  {
+    "address": "0x1C8B0F",
+    "translation": "الخيال!",
+    "shaped": "!ﻝﺎﻴﺨﻟﺍ"
+  },
+  {
+    "address": "0x1C8B1E",
+    "translation": "يا ساتر،",
+    "shaped": "،ﺮﺗﺎﺳ ﺎﻳ"
+  },
+  {
+    "address": "0x1C8B2F",
+    "translation": "أفزعتني حقاً!",
+    "shaped": "!ﺎﻘﺣ ﻲﻨﺘﻋﺰﻓﺃ"
+  },
+  {
+    "address": "0x1C8B40",
+    "translation": "أهلاً بك،",
+    "shaped": "،ﻚﺑ ﻼﻫﺃ"
+  },
+  {
+    "address": "0x1C8B4A",
+    "translation": "ستريجيل!",
+    "shaped": "!ﻞﻴﺠﻳﺮﺘﺳ"
+  },
+  {
+    "address": "0x1C8B54",
+    "translation": "مت يا دخيل!",
+    "shaped": "!ﻞﻴﺧﺩ ﺎﻳ ﺖﻣ"
+  },
+  {
+    "address": "0x1C8B64",
+    "translation": "أهكذا تعامل",
+    "shaped": "ﻞﻣﺎﻌﺗ ﺍﺬﻜﻫﺃ"
+  },
+  {
+    "address": "0x1C8B70",
+    "translation": "رسامك",
+    "shaped": "ﻚﻣﺎﺳﺭ"
+  },
+  {
+    "address": "0x1C8B7A",
+    "translation": "وصانعك؟",
+    "shaped": "؟ﻚﻌﻧﺎﺻﻭ"
+  },
+  {
+    "address": "0x1C8B8A",
+    "translation": "أنت لست من",
+    "shaped": "ﻦﻣ ﺖﺴﻟ ﺖﻧﺃ"
+  },
+  {
+    "address": "0x1C8B98",
+    "translation": "جنسنا!",
+    "shaped": "!ﺎﻨﺴﻨﺟ"
+  },
+  {
+    "address": "0x1C8BA4",
+    "translation": "ألم نلتقِ من قبل؟",
+    "shaped": "؟ﻞﺒﻗ ﻦﻣ ﻖﺘﻠﻧ ﻢﻟﺃ"
+  },
+  {
+    "address": "0x1C8BAE",
+    "translation": "المفتاح مرتفع",
+    "shaped": "ﻊﻔﺗﺮﻣ ﺡﺎﺘﻔﻤﻟﺍ"
+  },
+  {
+    "address": "0x1C8BBC",
+    "translation": "للغاية",
+    "shaped": "ﺔﻳﺎﻐﻠﻟ"
+  },
+  {
+    "address": "0x1C8BCA",
+    "translation": "لا يعجبني هذا",
+    "shaped": "ﺍﺬﻫ ﻲﻨﺒﺠﻌﻳ ﻻ"
+  },
+  {
+    "address": "0x1C8BD7",
+    "translation": "هذا الصندوق مريب...",
+    "shaped": "...ﺐﻳﺮﻣ ﻕﻭﺪﻨﺼﻟﺍ ﺍﺬﻫ"
+  },
+  {
+    "address": "0x1C8BE4",
+    "translation": "احذر!",
+    "shaped": "!ﺭﺬﺣﺍ"
+  },
+  {
+    "address": "0x1C8BF0",
+    "translation": "يقولون الفضول",
+    "shaped": "ﻝﻮﻀﻔﻟﺍ ﻥﻮﻟﻮﻘﻳ"
+  },
+  {
+    "address": "0x1C8C04",
+    "translation": "قتل القطة",
+    "shaped": "ﺔﻄﻘﻟﺍ ﻞﺘﻗ"
+  },
+  {
+    "address": "0x1C8C16",
+    "translation": "فقط أخرج",
+    "shaped": "ﺝﺮﺧﺃ ﻂﻘﻓ"
+  },
+  {
+    "address": "0x1C8C24",
+    "translation": "باب المصيدة!",
+    "shaped": "!ﺓﺪﻴﺼﻤﻟﺍ ﺏﺎﺑ"
+  },
+  {
+    "address": "0x1C8C34",
+    "translation": "مقرف!",
+    "shaped": "!ﻑﺮﻘﻣ"
+  },
+  {
+    "address": "0x1C8C3C",
+    "translation": "لهذا السبب",
+    "shaped": "ﺐﺒﺴﻟﺍ ﺍﺬﻬﻟ"
+  },
+  {
+    "address": "0x1C8C47",
+    "translation": "ندفع لك",
+    "shaped": "ﻚﻟ ﻊﻓﺪﻧ"
+  },
+  {
+    "address": "0x1C8C52",
+    "translation": "المال الكثير!",
+    "shaped": "!ﺮﻴﺜﻜﻟﺍ ﻝﺎﻤﻟﺍ"
+  },
+  {
+    "address": "0x1C8C62",
+    "translation": "مهلاً أنا",
+    "shaped": "ﺎﻧﺃ ﻼﻬﻣ"
+  },
+  {
+    "address": "0x1C8C6B",
+    "translation": "مجرد",
+    "shaped": "ﺩﺮﺠﻣ"
+  },
+  {
+    "address": "0x1C8C72",
+    "translation": "رسام",
+    "shaped": "ﻡﺎﺳﺭ"
+  },
+  {
+    "address": "0x1C8C7B",
+    "translation": "جائع!",
+    "shaped": "!ﻊﺋﺎﺟ"
+  },
+  {
+    "address": "0x1C8C86",
+    "translation": "حسناً، كنتُ",
+    "shaped": "ﺖﻨﻛ ،ﺎﻨﺴﺣ"
+  },
+  {
+    "address": "0x1C8C8E",
+    "translation": "كذلك سابقاً...",
+    "shaped": "...ﺎﻘﺑﺎﺳ ﻚﻟﺬﻛ"
+  },
+  {
+    "address": "0x1C8C9E",
+    "translation": "ما هي",
+    "shaped": "ﻲﻫ ﺎﻣ"
+  },
+  {
+    "address": "0x1C8CA9",
+    "translation": "كلمة السر؟",
+    "shaped": "؟ﺮﺴﻟﺍ ﺔﻤﻠﻛ"
+  },
+  {
+    "address": "0x1C8CB6",
+    "translation": "سأعطيك",
+    "shaped": "ﻚﻴﻄﻋﺄﺳ"
+  },
+  {
+    "address": "0x1C8CC0",
+    "translation": "واحدة قاضية...",
+    "shaped": "...ﺔﻴﺿﺎﻗ ﺓﺪﺣﺍﻭ"
+  },
+  {
+    "address": "0x1C8CCC",
+    "translation": "واو تمزيق!",
+    "shaped": "!ﻖﻳﺰﻤﺗ ﻭﺍﻭ"
+  },
+  {
+    "address": "0x1C8CDE",
+    "translation": "يا رجل انظر إلى",
+    "shaped": "ﻰﻟﺇ ﺮﻈﻧﺍ ﻞﺟﺭ ﺎﻳ"
+  },
+  {
+    "address": "0x1C8CEB",
+    "translation": "هذا المكان",
+    "shaped": "ﻥﺎﻜﻤﻟﺍ ﺍﺬﻫ"
+  },
+  {
+    "address": "0x1C8CFA",
+    "translation": "هو كأنه",
+    "shaped": "ﻪﻧﺄﻛ ﻮﻫ"
+  },
+  {
+    "address": "0x1C8D07",
+    "translation": "مدينة تحت الأرض!",
+    "shaped": "!ﺽﺭﻷﺍ ﺖﺤﺗ ﺔﻨﻳﺪﻣ"
+  },
+  {
+    "address": "0x1C8D1A",
+    "translation": "يبدو كالنهاية",
+    "shaped": "ﺔﻳﺎﻬﻨﻟﺎﻛ ﻭﺪﺒﻳ"
+  },
+  {
+    "address": "0x1C8D2D",
+    "translation": "من الصفحة الأولى؟",
+    "shaped": "؟ﻰﻟﻭﻷﺍ ﺔﺤﻔﺼﻟﺍ ﻦﻣ"
+  },
+  {
+    "address": "0x1C8D42",
+    "translation": "أوه أجل!",
+    "shaped": "!ﻞﺟﺃ ﻩﻭﺃ"
+  },
+  {
+    "address": "0x1C8D4E",
+    "translation": "ما هذا الهراء؟",
+    "shaped": "؟ﺀﺍﺮﻬﻟﺍ ﺍﺬﻫ ﺎﻣ"
+  },
+  {
+    "address": "0x1C8D5C",
+    "translation": "الذي حدث؟",
+    "shaped": "؟ﺙﺪﺣ ﻱﺬﻟﺍ"
+  },
+  {
+    "address": "0x1C8D68",
+    "translation": "أعشق هذه",
+    "shaped": "ﻩﺬﻫ ﻖﺸﻋﺃ"
+  },
+  {
+    "address": "0x1C8D73",
+    "translation": "شكراً!",
+    "shaped": "!ﺍﺮﻜﺷ"
+  },
+  {
+    "address": "0x1C8D7C",
+    "translation": "أعشق هذه",
+    "shaped": "ﻩﺬﻫ ﻖﺸﻋﺃ"
+  },
+  {
+    "address": "0x1C8D88",
+    "translation": "الطبول حقاً!",
+    "shaped": "!ﺎﻘﺣ ﻝﻮﺒﻄﻟﺍ"
+  },
+  {
+    "address": "0x1C8D98",
+    "translation": "ههه!",
+    "shaped": "!ﻪﻬﻫ"
+  },
+  {
+    "address": "0x1C8DA0",
+    "translation": "أمسكتك الآن",
+    "shaped": "ﻥﻵﺍ ﻚﺘﻜﺴﻣﺃ"
+  },
+  {
+    "address": "0x1C8DAF",
+    "translation": "أيها المشاغب!",
+    "shaped": "!ﺐﻏﺎﺸﻤﻟﺍ ﺎﻬﻳﺃ"
+  },
+  {
+    "address": "0x1C8DBE",
+    "translation": "ابتعد عنه،",
+    "shaped": "،ﻪﻨﻋ ﺪﻌﺘﺑﺍ"
+  },
+  {
+    "address": "0x1C8DD0",
+    "translation": "هذا فأري!",
+    "shaped": "!ﻱﺭﺄﻓ ﺍﺬﻫ"
+  },
+  {
+    "address": "0x1C8DE2",
+    "translation": "أنتم لا تكفون",
+    "shaped": "ﻥﻮﻔﻜﺗ ﻻ ﻢﺘﻧﺃ"
+  },
+  {
+    "address": "0x1C8DF2",
+    "translation": "عن التوافد!",
+    "shaped": "!ﺪﻓﺍﻮﺘﻟﺍ ﻦﻋ"
+  },
+  {
+    "address": "0x1C8E00",
+    "translation": "ذاك صحيح",
+    "shaped": "ﺢﻴﺤﺻ ﻙﺍﺫ"
+  },
+  {
+    "address": "0x1C8E12",
+    "translation": "لكن لن",
+    "shaped": "ﻦﻟ ﻦﻜﻟ"
+  },
+  {
+    "address": "0x1C8E23",
+    "translation": "تجد قاعدتنا!",
+    "shaped": "!ﺎﻨﺗﺪﻋﺎﻗ ﺪﺠﺗ"
+  },
+  {
+    "address": "0x1C8E34",
+    "translation": "ستموت أولاً!",
+    "shaped": "!ﻻﻭﺃ ﺕﻮﻤﺘﺳ"
+  },
+  {
+    "address": "0x1C8E48",
+    "translation": "هل تراهن؟",
+    "shaped": "؟ﻦﻫﺍﺮﺗ ﻞﻫ"
+  },
+  {
+    "address": "0x1C8E54",
+    "translation": "معذرة، لستُ",
+    "shaped": "ﺖﺴﻟ ،ﺓﺭﺬﻌﻣ"
+  },
+  {
+    "address": "0x1C8E5B",
+    "translation": "رهان خاسر!",
+    "shaped": "!ﺮﺳﺎﺧ ﻥﺎﻫﺭ"
+  },
+  {
+    "address": "0x1C8E68",
+    "translation": "كاد يصل",
+    "shaped": "ﻞﺼﻳ ﺩﺎﻛ"
+  },
+  {
+    "address": "0x1C8E76",
+    "translation": "رودكيل!",
+    "shaped": "!ﻞﻴﻛﺩﻭﺭ"
+  },
+  {
+    "address": "0x1C8E80",
+    "translation": "لا تقلق",
+    "shaped": "ﻖﻠﻘﺗ ﻻ"
+  },
+  {
+    "address": "0x1C8E90",
+    "translation": "سنجتاز هذا",
+    "shaped": "ﺍﺬﻫ ﺯﺎﺘﺠﻨﺳ"
+  },
+  {
+    "address": "0x1C8EA1",
+    "translation": "حتماً!",
+    "shaped": "!ﺎﻤﺘﺣ"
+  },
+  {
+    "address": "0x1C8EAE",
+    "translation": "أسفل في المجاري",
+    "shaped": "ﻱﺭﺎﺠﻤﻟﺍ ﻲﻓ ﻞﻔﺳﺃ"
+  },
+  {
+    "address": "0x1C8EC6",
+    "translation": "يععع، المكان",
+    "shaped": "ﻥﺎﻜﻤﻟﺍ ،ﻊﻌﻌﻳ"
+  },
+  {
+    "address": "0x1C8ED1",
+    "translation": "غارق في القذارة!",
+    "shaped": "!ﺓﺭﺍﺬﻘﻟﺍ ﻲﻓ ﻕﺭﺎﻏ"
+  },
+  {
+    "address": "0x1C8EE0",
+    "translation": "احذر!",
+    "shaped": "!ﺭﺬﺣﺍ"
+  },
+  {
+    "address": "0x1C8EED",
+    "translation": "أرصد إشارات",
+    "shaped": "ﺕﺍﺭﺎﺷﺇ ﺪﺻﺭﺃ"
+  },
+  {
+    "address": "0x1C8EFA",
+    "translation": "حيوية هنا!",
+    "shaped": "!ﺎﻨﻫ ﺔﻳﻮﻴﺣ"
+  },
+  {
+    "address": "0x1C8F08",
+    "translation": "أوه لا...",
+    "shaped": "...ﻻ ﻩﻭﺃ"
+  },
+  {
+    "address": "0x1C8F11",
+    "translation": "ستريجيل!",
+    "shaped": "!ﻞﻴﺠﻳﺮﺘﺳ"
+  },
+  {
+    "address": "0x1C8F1C",
+    "translation": "وليس",
+    "shaped": "ﺲﻴﻟﻭ"
+  },
+  {
+    "address": "0x1C8F24",
+    "translation": "وحداً فقط...",
+    "shaped": "...ﻂﻘﻓ ﺍﺪﺣﻭ"
+  },
+  {
+    "address": "0x1C8F32",
+    "translation": "ماذا تقولين؟",
+    "shaped": "؟ﻦﻴﻟﻮﻘﺗ ﺍﺫﺎﻣ"
+  },
+  {
+    "address": "0x1C8F40",
+    "translation": "اثنان أفضل",
+    "shaped": "ﻞﻀﻓﺃ ﻥﺎﻨﺛﺍ"
+  },
+  {
+    "address": "0x1C8F51",
+    "translation": "من واحد!",
+    "shaped": "!ﺪﺣﺍﻭ ﻦﻣ"
+  },
+  {
+    "address": "0x1C8F62",
+    "translation": "أرجوكِ، ارحميني",
+    "shaped": "ﻲﻨﻴﻤﺣﺭﺍ ،ﻙﻮﺟﺭﺃ"
+  },
+  {
+    "address": "0x1C8F6F",
+    "translation": "قليلاً!",
+    "shaped": "!ﻼﻴﻠﻗ"
+  },
+  {
+    "address": "0x1C8F7C",
+    "translation": "لنر ما هو",
+    "shaped": "ﻮﻫ ﺎﻣ ﺮﻨﻟ"
+  },
+  {
+    "address": "0x1C8F8D",
+    "translation": "خلف هذا الباب",
+    "shaped": "ﺏﺎﺒﻟﺍ ﺍﺬﻫ ﻒﻠﺧ"
+  },
+  {
+    "address": "0x1C8FA0",
+    "translation": "أجل، كلي شوق",
+    "shaped": "ﻕﻮﺷ ﻲﻠﻛ ،ﻞﺟﺃ"
+  },
+  {
+    "address": "0x1C8FA8",
+    "translation": "لأرى ما بالداخل!",
+    "shaped": "!ﻞﺧﺍﺪﻟﺎﺑ ﺎﻣ ﻯﺭﻷ"
+  },
+  {
+    "address": "0x1C8FB4",
+    "translation": "بالداخل",
+    "shaped": "ﻞﺧﺍﺪﻟﺎﺑ"
+  },
+  {
+    "address": "0x1C8FBC",
+    "translation": "واو، لا أذكر",
+    "shaped": "ﺮﻛﺫﺃ ﻻ ،ﻭﺍﻭ"
+  },
+  {
+    "address": "0x1C8FCA",
+    "translation": "هذه الصفحة...",
+    "shaped": "...ﺔﺤﻔﺼﻟﺍ ﻩﺬﻫ"
+  },
+  {
+    "address": "0x1C8FDE",
+    "translation": "يا للغرابة!",
+    "shaped": "!ﺔﺑﺍﺮﻐﻠﻟ ﺎﻳ"
+  },
+  {
+    "address": "0x1C8FEC",
+    "translation": "احترس،",
+    "shaped": "،ﺱﺮﺘﺣﺍ"
+  },
+  {
+    "address": "0x1C8FF8",
+    "translation": "فوقك تماماً!",
+    "shaped": "!ﺎﻣﺎﻤﺗ ﻚﻗﻮﻓ"
+  },
+  {
+    "address": "0x1C9004",
+    "translation": "العملية",
+    "shaped": "ﺔﻴﻠﻤﻌﻟﺍ"
+  },
+  {
+    "address": "0x1C9010",
+    "translation": "قد بدأت",
+    "shaped": "ﺕﺃﺪﺑ ﺪﻗ"
+  },
+  {
+    "address": "0x1C901E",
+    "translation": "أي عملية؟",
+    "shaped": "؟ﺔﻴﻠﻤﻋ ﻱﺃ"
+  },
+  {
+    "address": "0x1C902E",
+    "translation": "ولن تستطيع",
+    "shaped": "ﻊﻴﻄﺘﺴﺗ ﻦﻟﻭ"
+  },
+  {
+    "address": "0x1C903C",
+    "translation": "إيقافها!",
+    "shaped": "!ﺎﻬﻓﺎﻘﻳﺇ"
+  },
+  {
+    "address": "0x1C9046",
+    "translation": "بل سأوقفك أنت",
+    "shaped": "ﺖﻧﺃ ﻚﻔﻗﻭﺄﺳ ﻞﺑ"
+  },
+  {
+    "address": "0x1C9053",
+    "translation": "حتماً!",
+    "shaped": "!ﺎﻤﺘﺣ"
+  },
+  {
+    "address": "0x1C905E",
+    "translation": "شخص ما يحتاج",
+    "shaped": "ﺝﺎﺘﺤﻳ ﺎﻣ ﺺﺨﺷ"
+  },
+  {
+    "address": "0x1C906C",
+    "translation": "كثير من الهواء",
+    "shaped": "ﺀﺍﻮﻬﻟﺍ ﻦﻣ ﺮﻴﺜﻛ"
+  },
+  {
+    "address": "0x1C9079",
+    "translation": "هنا بالأسفل",
+    "shaped": "ﻞﻔﺳﻷﺎﺑ ﺎﻨﻫ"
+  },
+  {
+    "address": "0x1C9086",
+    "translation": "هيا، أرسل",
+    "shaped": "ﻞﺳﺭﺃ ،ﺎﻴﻫ"
+  },
+  {
+    "address": "0x1C9091",
+    "translation": "فأرك الصغير!",
+    "shaped": "!ﺮﻴﻐﺼﻟﺍ ﻙﺭﺄﻓ"
+  },
+  {
+    "address": "0x1C90A0",
+    "translation": "هجوم جوي!",
+    "shaped": "!ﻱﻮﺟ ﻡﻮﺠﻫ"
+  },
+  {
+    "address": "0x1C90B2",
+    "translation": "هذا المكان يقشعر",
+    "shaped": "ﺮﻌﺸﻘﻳ ﻥﺎﻜﻤﻟﺍ ﺍﺬﻫ"
+  },
+  {
+    "address": "0x1C90C3",
+    "translation": "منه بدني...",
+    "shaped": "...ﻲﻧﺪﺑ ﻪﻨﻣ"
+  },
+  {
+    "address": "0x1C90D2",
+    "translation": "همم، خيار",
+    "shaped": "ﺭﺎﻴﺧ ،ﻢﻤﻫ"
+  },
+  {
+    "address": "0x1C90E0",
+    "translation": "صعب...",
+    "shaped": "...ﺐﻌﺻ"
+  },
+  {
+    "address": "0x1C90EC",
+    "translation": "يا إلهي، هؤلاء",
+    "shaped": "ﺀﻻﺆﻫ ،ﻲﻬﻟﺇ ﺎﻳ"
+  },
+  {
+    "address": "0x1C90F8",
+    "translation": "الأوغاد في",
+    "shaped": "ﻲﻓ ﺩﺎﻏﻭﻷﺍ"
+  },
+  {
+    "address": "0x1C9101",
+    "translation": "كل مكان!",
+    "shaped": "!ﻥﺎﻜﻣ ﻞﻛ"
+  },
+  {
+    "address": "0x1C910E",
+    "translation": "لا يعجبني هذا",
+    "shaped": "ﺍﺬﻫ ﻲﻨﺒﺠﻌﻳ ﻻ"
+  },
+  {
+    "address": "0x1C911B",
+    "translation": "الصوت بالأسفل...",
+    "shaped": "...ﻞﻔﺳﻷﺎﺑ ﺕﻮﺼﻟﺍ"
+  },
+  {
+    "address": "0x1C9130",
+    "translation": "إياك والقفز",
+    "shaped": "ﺰﻔﻘﻟﺍﻭ ﻙﺎﻳﺇ"
+  },
+  {
+    "address": "0x1C913B",
+    "translation": "إلى ذلك الجحر",
+    "shaped": "ﺮﺤﺠﻟﺍ ﻚﻟﺫ ﻰﻟﺇ"
+  },
+  {
+    "address": "0x1C9145",
+    "translation": "المظلم!",
+    "shaped": "!ﻢﻠﻈﻤﻟﺍ"
+  },
+  {
+    "address": "0x1C914E",
+    "translation": "اعثر على شفرة القفل!",
+    "shaped": "!ﻞﻔﻘﻟﺍ ﺓﺮﻔﺷ ﻰﻠﻋ ﺮﺜﻋﺍ"
+  },
+  {
+    "address": "0x1C9164",
+    "translation": "وما هو هذا",
+    "shaped": "ﺍﺬﻫ ﻮﻫ ﺎﻣﻭ"
+  },
+  {
+    "address": "0x1C916F",
+    "translation": "الجهاز الغريب؟",
+    "shaped": "؟ﺐﻳﺮﻐﻟﺍ ﺯﺎﻬﺠﻟﺍ"
+  },
+  {
+    "address": "0x1C917E",
+    "translation": "يبدو كأنه نوع",
+    "shaped": "ﻉﻮﻧ ﻪﻧﺄﻛ ﻭﺪﺒﻳ"
+  },
+  {
+    "address": "0x1C918B",
+    "translation": "من الأقفال...",
+    "shaped": "...ﻝﺎﻔﻗﻷﺍ ﻦﻣ"
+  },
+  {
+    "address": "0x1C919A",
+    "translation": "هيا يا تيرنر،",
+    "shaped": "،ﺮﻧﺮﻴﺗ ﺎﻳ ﺎﻴﻫ"
+  },
+  {
+    "address": "0x1C91AB",
+    "translation": "لقد خيبت أملي!",
+    "shaped": "!ﻲﻠﻣﺃ ﺖﺒﻴﺧ ﺪﻘﻟ"
+  },
+  {
+    "address": "0x1C91C6",
+    "translation": "واو، فهمت الآن!",
+    "shaped": "!ﻥﻵﺍ ﺖﻤﻬﻓ ،ﻭﺍﻭ"
+  },
+  {
+    "address": "0x1C91D7",
+    "translation": "المتحولون يتغذون",
+    "shaped": "ﻥﻭﺬﻐﺘﻳ ﻥﻮﻟﻮﺤﺘﻤﻟﺍ"
+  },
+  {
+    "address": "0x1C91E8",
+    "translation": "على تلك الزواحف...",
+    "shaped": "...ﻒﺣﺍﻭﺰﻟﺍ ﻚﻠﺗ ﻰﻠﻋ"
+  },
+  {
+    "address": "0x1C91FC",
+    "translation": "المقرفة!",
+    "shaped": "!ﺔﻓﺮﻘﻤﻟﺍ"
+  },
+  {
+    "address": "0x1C9206",
+    "translation": "لكن",
+    "shaped": "ﻦﻜﻟ"
+  },
+  {
+    "address": "0x1C920E",
+    "translation": "لإطعام ماذا؟",
+    "shaped": "؟ﺍﺫﺎﻣ ﻡﺎﻌﻃﻹ"
+  },
+  {
+    "address": "0x1C921E",
+    "translation": "ما هذه",
+    "shaped": "ﻩﺬﻫ ﺎﻣ"
+  },
+  {
+    "address": "0x1C922D",
+    "translation": "خلايا سائلة",
+    "shaped": "ﺔﻠﺋﺎﺳ ﺎﻳﻼﺧ"
+  },
+  {
+    "address": "0x1C923A",
+    "translation": "على أي حال؟",
+    "shaped": "؟ﻝﺎﺣ ﻱﺃ ﻰﻠﻋ"
+  },
+  {
+    "address": "0x1C9244",
+    "translation": "سكيتش، ماسحي",
+    "shaped": "ﻲﺤﺳﺎﻣ ،ﺶﺘﻴﻜﺳ"
+  },
+  {
+    "address": "0x1C9257",
+    "translation": "يطلق إنذارات جنونية!",
+    "shaped": "!ﺔﻴﻧﻮﻨﺟ ﺕﺍﺭﺍﺬﻧﺇ ﻖﻠﻄﻳ"
+  },
+  {
+    "address": "0x1C9268",
+    "translation": "احذر فوراً!",
+    "shaped": "!ﺍﺭﻮﻓ ﺭﺬﺣﺍ"
+  },
+  {
+    "address": "0x1C9276",
+    "translation": "كان يجدر بي",
+    "shaped": "ﻲﺑ ﺭﺪﺠﻳ ﻥﺎﻛ"
+  },
+  {
+    "address": "0x1C9282",
+    "translation": "أن أتوقع ذلك...",
+    "shaped": "...ﻚﻟﺫ ﻊﻗﻮﺗﺃ ﻥﺃ"
+  },
+  {
+    "address": "0x1C928A",
+    "translation": "هذا وكر تفريخ",
+    "shaped": "ﺦﻳﺮﻔﺗ ﺮﻛﻭ ﺍﺬﻫ"
+  },
+  {
+    "address": "0x1C9298",
+    "translation": "المسوخ المتوحشة!",
+    "shaped": "!ﺔﺸﺣﻮﺘﻤﻟﺍ ﺥﻮﺴﻤﻟﺍ"
+  },
+  {
+    "address": "0x1C92AA",
+    "translation": "مواليد مسوخ",
+    "shaped": "ﺥﻮﺴﻣ ﺪﻴﻟﺍﻮﻣ"
+  },
+  {
+    "address": "0x1C92B1",
+    "translation": "جائعة ومتحولة!",
+    "shaped": "!ﺔﻟﻮﺤﺘﻣﻭ ﺔﻌﺋﺎﺟ"
+  },
+  {
+    "address": "0x1C92B9",
+    "translation": "يا للرعب!",
+    "shaped": "!ﺐﻋﺮﻠﻟ ﺎﻳ"
+  },
+  {
+    "address": "0x1C92C4",
+    "translation": "أرجو أن يكون هذا",
+    "shaped": "ﺍﺬﻫ ﻥﻮﻜﻳ ﻥﺃ ﻮﺟﺭﺃ"
+  },
+  {
+    "address": "0x1C92D0",
+    "translation": "انتهت الحلقة",
+    "shaped": "ﺔﻘﻠﺤﻟﺍ ﺖﻬﺘﻧﺍ"
+  },
+  {
+    "address": "0x1C92DB",
+    "translation": "انتهى الأمر",
+    "shaped": "ﺮﻣﻷﺍ ﻰﻬﺘﻧﺍ"
+  },
+  {
+    "address": "0x1C92E8",
+    "translation": "يا للهول!",
+    "shaped": "!ﻝﻮﻬﻠﻟ ﺎﻳ"
+  },
+  {
+    "address": "0x1C92FE",
+    "translation": "يا للهول!",
+    "shaped": "!ﻝﻮﻬﻠﻟ ﺎﻳ"
+  },
+  {
+    "address": "0x1C930A",
+    "translation": "قد دمرت",
+    "shaped": "ﺕﺮﻣﺩ ﺪﻗ"
+  },
+  {
+    "address": "0x1C931B",
+    "translation": "أطفالي!",
+    "shaped": "!ﻲﻟﺎﻔﻃﺃ"
+  },
+  {
+    "address": "0x1C932A",
+    "translation": "الآن ستدفع الثمن!",
+    "shaped": "!ﻦﻤﺜﻟﺍ ﻊﻓﺪﺘﺳ ﻥﻵﺍ"
+  },
+  {
+    "address": "0x1C933E",
+    "translation": "معذرة أيتها الضخمة!",
+    "shaped": "!ﺔﻤﺨﻀﻟﺍ ﺎﻬﺘﻳﺃ ﺓﺭﺬﻌﻣ"
+  },
+  {
+    "address": "0x1C934F",
+    "translation": "البقاء هنا",
+    "shaped": "ﺎﻨﻫ ﺀﺎﻘﺒﻟﺍ"
+  },
+  {
+    "address": "0x1C935D",
+    "translation": "للأقوى فقط!",
+    "shaped": "!ﻂﻘﻓ ﻯﻮﻗﻸﻟ"
+  },
+  {
+    "address": "0x1C936E",
+    "translation": "هنا هل تستطيع",
+    "shaped": "ﻊﻴﻄﺘﺴﺗ ﻞﻫ ﺎﻨﻫ"
+  },
+  {
+    "address": "0x1C937C",
+    "translation": "تحمل الحرارة؟",
+    "shaped": "؟ﺓﺭﺍﺮﺤﻟﺍ ﻞﻤﺤﺗ"
+  },
+  {
+    "address": "0x1C938C",
+    "translation": "أنتِ محترقة!",
+    "shaped": "!ﺔﻗﺮﺘﺤﻣ ﺖﻧﺃ"
+  },
+  {
+    "address": "0x1C939A",
+    "translation": "يا إلهي، يا لها",
+    "shaped": "ﺎﻬﻟ ﺎﻳ ،ﻲﻬﻟﺇ ﺎﻳ"
+  },
+  {
+    "address": "0x1C93A4",
+    "translation": "من رحلة مجنونة!",
+    "shaped": "!ﺔﻧﻮﻨﺠﻣ ﺔﻠﺣﺭ ﻦﻣ"
+  },
+  {
+    "address": "0x1C93AE",
+    "translation": "هذه الصفحة الصعبة!",
+    "shaped": "!ﺔﺒﻌﺼﻟﺍ ﺔﺤﻔﺼﻟﺍ ﻩﺬﻫ"
+  },
+  {
+    "address": "0x1C93B6",
+    "translation": "ماذا يفعلون",
+    "shaped": "ﻥﻮﻠﻌﻔﻳ ﺍﺫﺎﻣ"
+  },
+  {
+    "address": "0x1C93C6",
+    "translation": "البرد قارس جداً",
+    "shaped": "ﺍﺪﺟ ﺱﺭﺎﻗ ﺩﺮﺒﻟﺍ"
+  },
+  {
+    "address": "0x1C93D6",
+    "translation": "حمداً لله، انتهت",
+    "shaped": "ﺖﻬﺘﻧﺍ ،ﻪﻠﻟ ﺍﺪﻤﺣ"
+  },
+  {
+    "address": "0x1C93E4",
+    "translation": "هذه الصفحة الصعبة!",
+    "shaped": "!ﺔﺒﻌﺼﻟﺍ ﺔﺤﻔﺼﻟﺍ ﻩﺬﻫ"
+  },
+  {
+    "address": "0x1C93FA",
+    "translation": "أوه، ليس مرة أخرى!@!#!",
+    "shaped": "!#!@!ﻯﺮﺧﺃ ﺓﺮﻣ ﺲﻴﻟ ،ﻩﻭﺃ"
+  },
+  {
+    "address": "0x1C940E",
+    "translation": "البرد قارس جداً",
+    "shaped": "ﺍﺪﺟ ﺱﺭﺎﻗ ﺩﺮﺒﻟﺍ"
+  },
+  {
+    "address": "0x1C941C",
+    "translation": "هنا بالداخل!",
+    "shaped": "!ﻞﺧﺍﺪﻟﺎﺑ ﺎﻨﻫ"
+  },
+  {
+    "address": "0x1C9426",
+    "translation": "هل هذا بعض",
+    "shaped": "ﺾﻌﺑ ﺍﺬﻫ ﻞﻫ"
+  },
+  {
+    "address": "0x1C9433",
+    "translation": "مكان تخزين؟",
+    "shaped": "؟ﻦﻳﺰﺨﺗ ﻥﺎﻜﻣ"
+  },
+  {
+    "address": "0x1C9444",
+    "translation": "مخازننا",
+    "shaped": "ﺎﻨﻧﺯﺎﺨﻣ"
+  },
+  {
+    "address": "0x1C9453",
+    "translation": "مدمرة",
+    "shaped": "ﺓﺮﻣﺪﻣ"
+  },
+  {
+    "address": "0x1C9462",
+    "translation": "المخازن؟",
+    "shaped": "؟ﻥﺯﺎﺨﻤﻟﺍ"
+  },
+  {
+    "address": "0x1C9472",
+    "translation": "أنا محتار",
+    "shaped": "ﺭﺎﺘﺤﻣ ﺎﻧﺃ"
+  },
+  {
+    "address": "0x1C9480",
+    "translation": "جبال الهيمالايا",
+    "shaped": "ﺎﻳﻻﺎﻤﻴﻬﻟﺍ ﻝﺎﺒﺟ"
+  },
+  {
+    "address": "0x1C948C",
+    "translation": "ما هذا الصقيع؟",
+    "shaped": "؟ﻊﻴﻘﺼﻟﺍ ﺍﺬﻫ ﺎﻣ"
+  },
+  {
+    "address": "0x1C949B",
+    "translation": "جبال الروكي؟",
+    "shaped": "؟ﻲﻛﻭﺮﻟﺍ ﻝﺎﺒﺟ"
+  },
+  {
+    "address": "0x1C94AC",
+    "translation": "الجو متجمد هنا!",
+    "shaped": "!ﺎﻨﻫ ﺪﻤﺠﺘﻣ ﻮﺠﻟﺍ"
+  },
+  {
+    "address": "0x1C94BE",
+    "translation": "فقدنا الاتصال",
+    "shaped": "ﻝﺎﺼﺗﻻﺍ ﺎﻧﺪﻘﻓ"
+  },
+  {
+    "address": "0x1C94C9",
+    "translation": "هذه القرية",
+    "shaped": "ﺔﻳﺮﻘﻟﺍ ﻩﺬﻫ"
+  },
+  {
+    "address": "0x1C94D6",
+    "translation": "إلى السلالة",
+    "shaped": "ﺔﻟﻼﺴﻟﺍ ﻰﻟﺇ"
+  },
+  {
+    "address": "0x1C94E6",
+    "translation": "نحن نشك",
+    "shaped": "ﻚﺸﻧ ﻦﺤﻧ"
+  },
+  {
+    "address": "0x1C94F1",
+    "translation": "مورتوس",
+    "shaped": "ﺱﻮﺗﺭﻮﻣ"
+  },
+  {
+    "address": "0x1C94F8",
+    "translation": "بوجود",
+    "shaped": "ﺩﻮﺟﻮﺑ"
+  },
+  {
+    "address": "0x1C9504",
+    "translation": "مقر سري",
+    "shaped": "ﻱﺮﺳ ﺮﻘﻣ"
+  },
+  {
+    "address": "0x1C950D",
+    "translation": "للتدريب",
+    "shaped": "ﺐﻳﺭﺪﺘﻠﻟ"
+  },
+  {
+    "address": "0x1C9516",
+    "translation": "في هذه",
+    "shaped": "ﻩﺬﻫ ﻲﻓ"
+  },
+  {
+    "address": "0x1C9520",
+    "translation": "المنطقة",
+    "shaped": "ﺔﻘﻄﻨﻤﻟﺍ"
+  },
+  {
+    "address": "0x1C952C",
+    "translation": "ادخل وانظر",
+    "shaped": "ﺮﻈﻧﺍﻭ ﻞﺧﺩﺍ"
+  },
+  {
+    "address": "0x1C953A",
+    "translation": "ما الخبر",
+    "shaped": "ﺮﺒﺨﻟﺍ ﺎﻣ"
+  },
+  {
+    "address": "0x1C9548",
+    "translation": "مدينة التبت",
+    "shaped": "ﺖﺒﺘﻟﺍ ﺔﻨﻳﺪﻣ"
+  },
+  {
+    "address": "0x1C9554",
+    "translation": "هل تأتي",
+    "shaped": "ﻲﺗﺄﺗ ﻞﻫ"
+  },
+  {
+    "address": "0x1C9560",
+    "translation": "من المعبد",
+    "shaped": "ﺪﺒﻌﻤﻟﺍ ﻦﻣ"
+  },
+  {
+    "address": "0x1C9574",
+    "translation": "للقتال في",
+    "shaped": "ﻲﻓ ﻝﺎﺘﻘﻠﻟ"
+  },
+  {
+    "address": "0x1C9582",
+    "translation": "البطولة؟",
+    "shaped": "؟ﺔﻟﻮﻄﺒﻟﺍ"
+  },
+  {
+    "address": "0x1C9594",
+    "translation": "البطولة؟",
+    "shaped": "؟ﺔﻟﻮﻄﺒﻟﺍ"
+  },
+  {
+    "address": "0x1C95A0",
+    "translation": "أه نعم طبعا!",
+    "shaped": "!ﺎﻌﺒﻃ ﻢﻌﻧ ﻩﺃ"
+  },
+  {
+    "address": "0x1C95B2",
+    "translation": "إذن لنر",
+    "shaped": "ﺮﻨﻟ ﻥﺫﺇ"
+  },
+  {
+    "address": "0x1C95C1",
+    "translation": "كم أنت",
+    "shaped": "ﺖﻧﺃ ﻢﻛ"
+  },
+  {
+    "address": "0x1C95CA",
+    "translation": "بارع!",
+    "shaped": "!ﻉﺭﺎﺑ"
+  },
+  {
+    "address": "0x1C95D4",
+    "translation": "جيد كفاية؟",
+    "shaped": "؟ﺔﻳﺎﻔﻛ ﺪﻴﺟ"
+  },
+  {
+    "address": "0x1C95E2",
+    "translation": "أظن لا!",
+    "shaped": "!ﻻ ﻦﻇﺃ"
+  },
+  {
+    "address": "0x1C95F0",
+    "translation": "آها! أستطيع استخدام",
+    "shaped": "ﻡﺍﺪﺨﺘﺳﺍ ﻊﻴﻄﺘﺳﺃ !ﺎﻫﺁ"
+  },
+  {
+    "address": "0x1C9601",
+    "translation": "بعض المؤن!",
+    "shaped": "!ﻥﺆﻤﻟﺍ ﺾﻌﺑ"
+  },
+  {
+    "address": "0x1C9612",
+    "translation": "يجب أن أكون حذرا",
+    "shaped": "ﺍﺭﺬﺣ ﻥﻮﻛﺃ ﻥﺃ ﺐﺠﻳ"
+  },
+  {
+    "address": "0x1C9623",
+    "translation": "مع هذه الأشياء!",
+    "shaped": "!ﺀﺎﻴﺷﻷﺍ ﻩﺬﻫ ﻊﻣ"
+  },
+  {
+    "address": "0x1C9638",
+    "translation": "جيز يا تورنر",
+    "shaped": "ﺮﻧﺭﻮﺗ ﺎﻳ ﺰﻴﺟ"
+  },
+  {
+    "address": "0x1C9646",
+    "translation": "تمالك نفسك!",
+    "shaped": "!ﻚﺴﻔﻧ ﻚﻟﺎﻤﺗ"
+  },
+  {
+    "address": "0x1C9654",
+    "translation": "قد بنوا",
+    "shaped": "ﺍﻮﻨﺑ ﺪﻗ"
+  },
+  {
+    "address": "0x1C9662",
+    "translation": "تعزيزات!",
+    "shaped": "!ﺕﺍﺰﻳﺰﻌﺗ"
+  },
+  {
+    "address": "0x1C9674",
+    "translation": "تعامل معه!",
+    "shaped": "!ﻪﻌﻣ ﻞﻣﺎﻌﺗ"
+  },
+  {
+    "address": "0x1C9684",
+    "translation": "هؤلاء المخيفون",
+    "shaped": "ﻥﻮﻔﻴﺨﻤﻟﺍ ﺀﻻﺆﻫ"
+  },
+  {
+    "address": "0x1C9691",
+    "translation": "لن يتوقفوا!",
+    "shaped": "!ﺍﻮﻔﻗﻮﺘﻳ ﻦﻟ"
+  },
+  {
+    "address": "0x1C96A0",
+    "translation": "غط",
+    "shaped": "ﻂﻏ"
+  },
+  {
+    "address": "0x1C96AD",
+    "translation": "الفجوة أولا!",
+    "shaped": "!ﻻﻭﺃ ﺓﻮﺠﻔﻟﺍ"
+  },
+  {
+    "address": "0x1C96BA",
+    "translation": "هذا سيعلمك",
+    "shaped": "ﻚﻤﻠﻌﻴﺳ ﺍﺬﻫ"
+  },
+  {
+    "address": "0x1C96C2",
+    "translation": "درساً لن تنساه!",
+    "shaped": "!ﻩﺎﺴﻨﺗ ﻦﻟ ﺎﺳﺭﺩ"
+  },
+  {
+    "address": "0x1C96CE",
+    "translation": "ظننت أن هذا",
+    "shaped": "ﺍﺬﻫ ﻥﺃ ﺖﻨﻨﻇ"
+  },
+  {
+    "address": "0x1C96DF",
+    "translation": "سيكون نزهة في",
+    "shaped": "ﻲﻓ ﺔﻫﺰﻧ ﻥﻮﻜﻴﺳ"
+  },
+  {
+    "address": "0x1C96EC",
+    "translation": "الحديقة!",
+    "shaped": "!ﺔﻘﻳﺪﺤﻟﺍ"
+  },
+  {
+    "address": "0x1C96F8",
+    "translation": "وجدتها!",
+    "shaped": "!ﺎﻬﺗﺪﺟﻭ"
+  },
+  {
+    "address": "0x1C9700",
+    "translation": "عفواً!",
+    "shaped": "!ﺍﻮﻔﻋ"
+  },
+  {
+    "address": "0x1C9708",
+    "translation": "مجرد زاحف؟",
+    "shaped": "؟ﻒﺣﺍﺯ ﺩﺮﺠﻣ"
+  },
+  {
+    "address": "0x1C971A",
+    "translation": "أين ال@#؟",
+    "shaped": "؟#@ﻝﺍ ﻦﻳﺃ"
+  },
+  {
+    "address": "0x1C9728",
+    "translation": "هل الجميع؟",
+    "shaped": "؟ﻊﻴﻤﺠﻟﺍ ﻞﻫ"
+  },
+  {
+    "address": "0x1C9738",
+    "translation": "الهدوء قبل",
+    "shaped": "ﻞﺒﻗ ﺀﻭﺪﻬﻟﺍ"
+  },
+  {
+    "address": "0x1C9744",
+    "translation": "العاصفة؟",
+    "shaped": "؟ﺔﻔﺻﺎﻌﻟﺍ"
+  },
+  {
+    "address": "0x1C9750",
+    "translation": "هذا الجدار",
+    "shaped": "ﺭﺍﺪﺠﻟﺍ ﺍﺬﻫ"
+  },
+  {
+    "address": "0x1C975A",
+    "translation": "يبدو ضعيفا",
+    "shaped": "ﺎﻔﻴﻌﺿ ﻭﺪﺒﻳ"
+  },
+  {
+    "address": "0x1C976A",
+    "translation": "سكيتش هذا",
+    "shaped": "ﺍﺬﻫ ﺶﺘﻴﻜﺳ"
+  },
+  {
+    "address": "0x1C9777",
+    "translation": "هذا المكان حي!",
+    "shaped": "!ﻲﺣ ﻥﺎﻜﻤﻟﺍ ﺍﺬﻫ"
+  },
+  {
+    "address": "0x1C978A",
+    "translation": "إنها مظلمة جدا--",
+    "shaped": "--ﺍﺪﺟ ﺔﻤﻠﻈﻣ ﺎﻬﻧﺇ"
+  },
+  {
+    "address": "0x1C979A",
+    "translation": "لا أستطيع الرؤية @#!",
+    "shaped": "!#@ ﺔﻳﺅﺮﻟﺍ ﻊﻴﻄﺘﺳﺃ ﻻ"
+  },
+  {
+    "address": "0x1C97AC",
+    "translation": "تحرك بسرعة!",
+    "shaped": "!ﺔﻋﺮﺴﺑ ﻙﺮﺤﺗ"
+  },
+  {
+    "address": "0x1C97B8",
+    "translation": "كيف أحصل",
+    "shaped": "ﻞﺼﺣﺃ ﻒﻴﻛ"
+  },
+  {
+    "address": "0x1C97C5",
+    "translation": "أخرج من هنا؟",
+    "shaped": "؟ﺎﻨﻫ ﻦﻣ ﺝﺮﺧﺃ"
+  },
+  {
+    "address": "0x1C97D2",
+    "translation": "انظر حولك!",
+    "shaped": "!ﻚﻟﻮﺣ ﺮﻈﻧﺍ"
+  },
+  {
+    "address": "0x1C97E4",
+    "translation": "بالداخل!",
+    "shaped": "!ﻞﺧﺍﺪﻟﺎﺑ"
+  },
+  {
+    "address": "0x1C97EE",
+    "translation": "غرفة البطولة",
+    "shaped": "ﺔﻟﻮﻄﺒﻟﺍ ﺔﻓﺮﻏ"
+  },
+  {
+    "address": "0x1C9802",
+    "translation": "كنت أعلم هذا",
+    "shaped": "ﺍﺬﻫ ﻢﻠﻋﺃ ﺖﻨﻛ"
+  },
+  {
+    "address": "0x1C980E",
+    "translation": "المدخل كان",
+    "shaped": "ﻥﺎﻛ ﻞﺧﺪﻤﻟﺍ"
+  },
+  {
+    "address": "0x1C981A",
+    "translation": "أخبار سيئة!",
+    "shaped": "!ﺔﺌﻴﺳ ﺭﺎﺒﺧﺃ"
+  },
+  {
+    "address": "0x1C9826",
+    "translation": "بشري! هذا",
+    "shaped": "ﺍﺬﻫ !ﻱﺮﺸﺑ"
+  },
+  {
+    "address": "0x1C9832",
+    "translation": "البطولة هي",
+    "shaped": "ﻲﻫ ﺔﻟﻮﻄﺒﻟﺍ"
+  },
+  {
+    "address": "0x1C9840",
+    "translation": "لكنغ-فنغ",
+    "shaped": "ﻎﻨﻓ-ﻎﻨﻜﻟ"
+  },
+  {
+    "address": "0x1C984E",
+    "translation": "خريجون!",
+    "shaped": "!ﻥﻮﺠﻳﺮﺧ"
+  },
+  {
+    "address": "0x1C985A",
+    "translation": "كونغ فو؟",
+    "shaped": "؟ﻮﻓ ﻎﻧﻮﻛ"
+  },
+  {
+    "address": "0x1C9866",
+    "translation": "سيد المعبد",
+    "shaped": "ﺪﺒﻌﻤﻟﺍ ﺪﻴﺳ"
+  },
+  {
+    "address": "0x1C9879",
+    "translation": "مدربنا",
+    "shaped": "ﺎﻨﺑﺭﺪﻣ"
+  },
+  {
+    "address": "0x1C9888",
+    "translation": "أين هو",
+    "shaped": "ﻮﻫ ﻦﻳﺃ"
+  },
+  {
+    "address": "0x1C9891",
+    "translation": "هذا المعبد؟",
+    "shaped": "؟ﺪﺒﻌﻤﻟﺍ ﺍﺬﻫ"
+  },
+  {
+    "address": "0x1C98A0",
+    "translation": "لابد أنك",
+    "shaped": "ﻚﻧﺃ ﺪﺑﻻ"
+  },
+  {
+    "address": "0x1C98A9",
+    "translation": "تمازحني!",
+    "shaped": "!ﻲﻨﺣﺯﺎﻤﺗ"
+  },
+  {
+    "address": "0x1C98B6",
+    "translation": "ستريجيل!",
+    "shaped": "!ﻞﻴﺠﻳﺮﺘﺳ"
+  },
+  {
+    "address": "0x1C98C4",
+    "translation": "غرافيس اصنع",
+    "shaped": "ﻊﻨﺻﺍ ﺲﻴﻓﺍﺮﻏ"
+  },
+  {
+    "address": "0x1C98D1",
+    "translation": "بسرعة!",
+    "shaped": "!ﺔﻋﺮﺴﺑ"
+  },
+  {
+    "address": "0x1C98DC",
+    "translation": "ستيكس أنت",
+    "shaped": "ﺖﻧﺃ ﺲﻜﻴﺘﺳ"
+  },
+  {
+    "address": "0x1C98E9",
+    "translation": "التالي!",
+    "shaped": "!ﻲﻟﺎﺘﻟﺍ"
+  },
+  {
+    "address": "0x1C98F2",
+    "translation": "سحقاً... مونغوريا",
+    "shaped": "ﺎﻳﺭﻮﻐﻧﻮﻣ ...ﺎﻘﺤﺳ"
+  },
+  {
+    "address": "0x1C9905",
+    "translation": "أرينا براعتكِ!",
+    "shaped": "!ﻚﺘﻋﺍﺮﺑ ﺎﻨﻳﺭﺃ"
+  },
+  {
+    "address": "0x1C9912",
+    "translation": "ليس سيئا يا بشري",
+    "shaped": "ﻱﺮﺸﺑ ﺎﻳ ﺎﺌﻴﺳ ﺲﻴﻟ"
+  },
+  {
+    "address": "0x1C9922",
+    "translation": "سندعك تذهب",
+    "shaped": "ﺐﻫﺬﺗ ﻚﻋﺪﻨﺳ"
+  },
+  {
+    "address": "0x1C9936",
+    "translation": "المعبد هو",
+    "shaped": "ﻮﻫ ﺪﺒﻌﻤﻟﺍ"
+  },
+  {
+    "address": "0x1C9944",
+    "translation": "إلى الشمال",
+    "shaped": "ﻝﺎﻤﺸﻟﺍ ﻰﻟﺇ"
+  },
+  {
+    "address": "0x1C9956",
+    "translation": "لكن لا أرجو--",
+    "shaped": "--ﻮﺟﺭﺃ ﻻ ﻦﻜﻟ"
+  },
+  {
+    "address": "0x1C9965",
+    "translation": "لن تصل!",
+    "shaped": "!ﻞﺼﺗ ﻦﻟ"
+  },
+  {
+    "address": "0x1C997A",
+    "translation": "حيلك",
+    "shaped": "ﻚﻠﻴﺣ"
+  },
+  {
+    "address": "0x1C998A",
+    "translation": "عديمة الفائدة هنا",
+    "shaped": "ﺎﻨﻫ ﺓﺪﺋﺎﻔﻟﺍ ﺔﻤﻳﺪﻋ"
+  },
+  {
+    "address": "0x1C999C",
+    "translation": "لاحقا في الجبال",
+    "shaped": "ﻝﺎﺒﺠﻟﺍ ﻲﻓ ﺎﻘﺣﻻ"
+  },
+  {
+    "address": "0x1C99B6",
+    "translation": "آه أخيرا --",
+    "shaped": "-- ﺍﺮﻴﺧﺃ ﻩﺁ"
+  },
+  {
+    "address": "0x1C99C5",
+    "translation": "المعبد!",
+    "shaped": "!ﺪﺒﻌﻤﻟﺍ"
+  },
+  {
+    "address": "0x1C99D2",
+    "translation": "لم يفعل أحد قط",
+    "shaped": "ﻂﻗ ﺪﺣﺃ ﻞﻌﻔﻳ ﻢﻟ"
+  },
+  {
+    "address": "0x1C99DE",
+    "translation": "يتجاوزني!",
+    "shaped": "!ﻲﻧﺯﻭﺎﺠﺘﻳ"
+  },
+  {
+    "address": "0x1C99EE",
+    "translation": "حقاً؟",
+    "shaped": "؟ﺎﻘﺣ"
+  },
+  {
+    "address": "0x1C99F8",
+    "translation": "حقاً!",
+    "shaped": "!ﺎﻘﺣ"
+  },
+  {
+    "address": "0x1C9A02",
+    "translation": "فقط ارمِ",
+    "shaped": "ﻡﺭﺍ ﻂﻘﻓ"
+  },
+  {
+    "address": "0x1C9A0D",
+    "translation": "واحدة له!",
+    "shaped": "!ﻪﻟ ﺓﺪﺣﺍﻭ"
+  },
+  {
+    "address": "0x1C9A18",
+    "translation": "واو ذاك",
+    "shaped": "ﻙﺍﺫ ﻭﺍﻭ"
+  },
+  {
+    "address": "0x1C9A24",
+    "translation": "عميق يا أخي!",
+    "shaped": "!ﻲﺧﺃ ﺎﻳ ﻖﻴﻤﻋ"
+  },
+  {
+    "address": "0x1C9A30",
+    "translation": "المعبد عند البوابات",
+    "shaped": "ﺕﺎﺑﺍﻮﺒﻟﺍ ﺪﻨﻋ ﺪﺒﻌﻤﻟﺍ"
+  },
+  {
+    "address": "0x1C9A4A",
+    "translation": "هؤلاء الأوغاد",
+    "shaped": "ﺩﺎﻏﻭﻷﺍ ﺀﻻﺆﻫ"
+  },
+  {
+    "address": "0x1C9A57",
+    "translation": "يتقدمون",
+    "shaped": "ﻥﻮﻣﺪﻘﺘﻳ"
+  },
+  {
+    "address": "0x1C9A66",
+    "translation": "أعصابي!",
+    "shaped": "!ﻲﺑﺎﺼﻋﺃ"
+  },
+  {
+    "address": "0x1C9A72",
+    "translation": "؟",
+    "shaped": "؟"
+  },
+  {
+    "address": "0x1C9A78",
+    "translation": "راقب توقيتك!",
+    "shaped": "!ﻚﺘﻴﻗﻮﺗ ﺐﻗﺍﺭ"
+  },
+  {
+    "address": "0x1C9A8C",
+    "translation": "ساحة التدريب",
+    "shaped": "ﺐﻳﺭﺪﺘﻟﺍ ﺔﺣﺎﺳ"
+  },
+  {
+    "address": "0x1C9AA0",
+    "translation": "هي أين",
+    "shaped": "ﻦﻳﺃ ﻲﻫ"
+  },
+  {
+    "address": "0x1C9AAD",
+    "translation": "الاستقبال",
+    "shaped": "ﻝﺎﺒﻘﺘﺳﻻﺍ"
+  },
+  {
+    "address": "0x1C9ABB",
+    "translation": "حفلة؟",
+    "shaped": "؟ﺔﻠﻔﺣ"
+  },
+  {
+    "address": "0x1C9AC4",
+    "translation": "هنا بالضبط!",
+    "shaped": "!ﻂﺒﻀﻟﺎﺑ ﺎﻨﻫ"
+  },
+  {
+    "address": "0x1C9AD2",
+    "translation": "خلني أختبر",
+    "shaped": "ﺮﺒﺘﺧﺃ ﻲﻨﻠﺧ"
+  },
+  {
+    "address": "0x1C9AE0",
+    "translation": "مهاراتي عليك!",
+    "shaped": "!ﻚﻴﻠﻋ ﻲﺗﺍﺭﺎﻬﻣ"
+  },
+  {
+    "address": "0x1C9AF0",
+    "translation": "هل لدي",
+    "shaped": "ﻱﺪﻟ ﻞﻫ"
+  },
+  {
+    "address": "0x1C9AFA",
+    "translation": "خيار آخر؟",
+    "shaped": "؟ﺮﺧﺁ ﺭﺎﻴﺧ"
+  },
+  {
+    "address": "0x1C9B06",
+    "translation": "نتدرب لأجل",
+    "shaped": "ﻞﺟﻷ ﺏﺭﺪﺘﻧ"
+  },
+  {
+    "address": "0x1C9B19",
+    "translation": "الاختبار الأخير!",
+    "shaped": "!ﺮﻴﺧﻷﺍ ﺭﺎﺒﺘﺧﻻﺍ"
+  },
+  {
+    "address": "0x1C9B2A",
+    "translation": "مهلاً، هل بالغتُ",
+    "shaped": "ﺖﻐﻟﺎﺑ ﻞﻫ ،ﻼﻬﻣ"
+  },
+  {
+    "address": "0x1C9B3A",
+    "translation": "في قسوتي عليك؟",
+    "shaped": "؟ﻚﻴﻠﻋ ﻲﺗﻮﺴﻗ ﻲﻓ"
+  },
+  {
+    "address": "0x1C9B4A",
+    "translation": "أم أن المشكلة في",
+    "shaped": "ﻲﻓ ﺔﻠﻜﺸﻤﻟﺍ ﻥﺃ ﻡﺃ"
+  },
+  {
+    "address": "0x1C9B58",
+    "translation": "مزيل عرقي؟",
+    "shaped": "؟ﻲﻗﺮﻋ ﻞﻳﺰﻣ"
+  },
+  {
+    "address": "0x1C9B64",
+    "translation": "فأرك يستطيع",
+    "shaped": "ﻊﻴﻄﺘﺴﻳ ﻙﺭﺄﻓ"
+  },
+  {
+    "address": "0x1C9B73",
+    "translation": "أن يكون مفيدا هنا!",
+    "shaped": "!ﺎﻨﻫ ﺍﺪﻴﻔﻣ ﻥﻮﻜﻳ ﻥﺃ"
+  },
+  {
+    "address": "0x1C9B84",
+    "translation": "معذرة، لستُ",
+    "shaped": "ﺖﺴﻟ ،ﺓﺭﺬﻌﻣ"
+  },
+  {
+    "address": "0x1C9B8B",
+    "translation": "مهتماً بالمواعدة!",
+    "shaped": "!ﺓﺪﻋﺍﻮﻤﻟﺎﺑ ﺎﻤﺘﻬﻣ"
+  },
+  {
+    "address": "0x1C9B96",
+    "translation": "ما الأخبار",
+    "shaped": "ﺭﺎﺒﺧﻷﺍ ﺎﻣ"
+  },
+  {
+    "address": "0x1C9BA0",
+    "translation": "الآن يا مورتوس؟",
+    "shaped": "؟ﺱﻮﺗﺭﻮﻣ ﺎﻳ ﻥﻵﺍ"
+  },
+  {
+    "address": "0x1C9BAE",
+    "translation": "اللعنة!",
+    "shaped": "!ﺔﻨﻌﻠﻟﺍ"
+  },
+  {
+    "address": "0x1C9BB8",
+    "translation": "علي أن أحصل",
+    "shaped": "ﻞﺼﺣﺃ ﻥﺃ ﻲﻠﻋ"
+  },
+  {
+    "address": "0x1C9BC4",
+    "translation": "أخرج من هنا!",
+    "shaped": "!ﺎﻨﻫ ﻦﻣ ﺝﺮﺧﺃ"
+  },
+  {
+    "address": "0x1C9BD2",
+    "translation": "تباً لك!@#",
+    "shaped": "#@!ﻚﻟ ﺎﺒﺗ"
+  },
+  {
+    "address": "0x1C9BDA",
+    "translation": "ليس ذاك!",
+    "shaped": "!ﻙﺍﺫ ﺲﻴﻟ"
+  },
+  {
+    "address": "0x1C9BEA",
+    "translation": "ها نحن",
+    "shaped": "ﻦﺤﻧ ﺎﻫ"
+  },
+  {
+    "address": "0x1C9BF4",
+    "translation": "نبدأ",
+    "shaped": "ﺃﺪﺒﻧ"
+  },
+  {
+    "address": "0x1C9BFC",
+    "translation": "تحت الأرض",
+    "shaped": "ﺽﺭﻷﺍ ﺖﺤﺗ"
+  },
+  {
+    "address": "0x1C9C0A",
+    "translation": "كان قريبا",
+    "shaped": "ﺎﺒﻳﺮﻗ ﻥﺎﻛ"
+  },
+  {
+    "address": "0x1C9C19",
+    "translation": "وااو!",
+    "shaped": "!ﻭﺍﺍﻭ"
+  },
+  {
+    "address": "0x1C9C22",
+    "translation": "ما الأمر مع كل",
+    "shaped": "ﻞﻛ ﻊﻣ ﺮﻣﻷﺍ ﺎﻣ"
+  },
+  {
+    "address": "0x1C9C32",
+    "translation": "هذه الفخاخ؟",
+    "shaped": "؟ﺥﺎﺨﻔﻟﺍ ﻩﺬﻫ"
+  },
+  {
+    "address": "0x1C9C40",
+    "translation": "هذا هو",
+    "shaped": "ﻮﻫ ﺍﺬﻫ"
+  },
+  {
+    "address": "0x1C9C4C",
+    "translation": "مسار",
+    "shaped": "ﺭﺎﺴﻣ"
+  },
+  {
+    "address": "0x1C9C56",
+    "translation": "الاختبار الأخير!",
+    "shaped": "!ﺮﻴﺧﻷﺍ ﺭﺎﺒﺘﺧﻻﺍ"
+  },
+  {
+    "address": "0x1C9C68",
+    "translation": "احذر!",
+    "shaped": "!ﺭﺬﺣﺍ"
+  },
+  {
+    "address": "0x1C9C74",
+    "translation": "يبدو أن",
+    "shaped": "ﻥﺃ ﻭﺪﺒﻳ"
+  },
+  {
+    "address": "0x1C9C7F",
+    "translation": "أنا محاصر!",
+    "shaped": "!ﺮﺻﺎﺤﻣ ﺎﻧﺃ"
+  },
+  {
+    "address": "0x1C9C8E",
+    "translation": "دع رودكيل",
+    "shaped": "ﻞﻴﻛﺩﻭﺭ ﻉﺩ"
+  },
+  {
+    "address": "0x1C9C99",
+    "translation": "يتولى الأمر!",
+    "shaped": "!ﺮﻣﻷﺍ ﻰﻟﻮﺘﻳ"
+  },
+  {
+    "address": "0x1C9CA4",
+    "translation": "غرفة كنغ-فنغ",
+    "shaped": "ﻎﻨﻓ-ﻎﻨﻛ ﺔﻓﺮﻏ"
+  },
+  {
+    "address": "0x1C9CBA",
+    "translation": "عليك أن تكون",
+    "shaped": "ﻥﻮﻜﺗ ﻥﺃ ﻚﻴﻠﻋ"
+  },
+  {
+    "address": "0x1C9CC6",
+    "translation": "الفنغ القديم هاه؟",
+    "shaped": "؟ﻩﺎﻫ ﻢﻳﺪﻘﻟﺍ ﻎﻨﻔﻟﺍ"
+  },
+  {
+    "address": "0x1C9CDA",
+    "translation": "أنا المسؤول",
+    "shaped": "ﻝﻭﺆﺴﻤﻟﺍ ﺎﻧﺃ"
+  },
+  {
+    "address": "0x1C9CE8",
+    "translation": "عن التدريب",
+    "shaped": "ﺐﻳﺭﺪﺘﻟﺍ ﻦﻋ"
+  },
+  {
+    "address": "0x1C9CF4",
+    "translation": "شعب مورتوس",
+    "shaped": "ﺱﻮﺗﺭﻮﻣ ﺐﻌﺷ"
+  },
+  {
+    "address": "0x1C9D06",
+    "translation": "أظافر أنيقة،",
+    "shaped": "،ﺔﻘﻴﻧﺃ ﺮﻓﺎﻇﺃ"
+  },
+  {
+    "address": "0x1C9D18",
+    "translation": "يا صاح!",
+    "shaped": "!ﺡﺎﺻ ﺎﻳ"
+  },
+  {
+    "address": "0x1C9D20",
+    "translation": "هل تريدني أن",
+    "shaped": "ﻥﺃ ﻲﻧﺪﻳﺮﺗ ﻞﻫ"
+  },
+  {
+    "address": "0x1C9D2E",
+    "translation": "أمزقك بها يا هذا؟",
+    "shaped": "؟ﺍﺬﻫ ﺎﻳ ﺎﻬﺑ ﻚﻗﺰﻣﺃ"
+  },
+  {
+    "address": "0x1C9D42",
+    "translation": "يا للهول!",
+    "shaped": "!ﻝﻮﻬﻠﻟ ﺎﻳ"
+  },
+  {
+    "address": "0x1C9D4C",
+    "translation": "دعني أعطي",
+    "shaped": "ﻲﻄﻋﺃ ﻲﻨﻋﺩ"
+  },
+  {
+    "address": "0x1C9D58",
+    "translation": "إياك درسا!",
+    "shaped": "!ﺎﺳﺭﺩ ﻙﺎﻳﺇ"
+  },
+  {
+    "address": "0x1C9D68",
+    "translation": "أوه ننزل",
+    "shaped": "ﻝﺰﻨﻧ ﻩﻭﺃ"
+  },
+  {
+    "address": "0x1C9D77",
+    "translation": "السيد فنغ؟",
+    "shaped": "؟ﻎﻨﻓ ﺪﻴﺴﻟﺍ"
+  },
+  {
+    "address": "0x1C9D84",
+    "translation": "استمتعت بالحصة",
+    "shaped": "ﺔﺼﺤﻟﺎﺑ ﺖﻌﺘﻤﺘﺳﺍ"
+  },
+  {
+    "address": "0x1C9D98",
+    "translation": "آسف لرؤيتك",
+    "shaped": "ﻚﺘﻳﺅﺮﻟ ﻒﺳﺁ"
+  },
+  {
+    "address": "0x1C9DA9",
+    "translation": "الإنسحاب",
+    "shaped": "ﺏﺎﺤﺴﻧﻹﺍ"
+  },
+  {
+    "address": "0x1C9DB6",
+    "translation": "هل تأخذ",
+    "shaped": "ﺬﺧﺄﺗ ﻞﻫ"
+  },
+  {
+    "address": "0x1C9DC1",
+    "translation": "الاختبار الأخير؟",
+    "shaped": "؟ﺮﻴﺧﻷﺍ ﺭﺎﺒﺘﺧﻻﺍ"
+  },
+  {
+    "address": "0x1C9DD2",
+    "translation": "ذاك صحيح",
+    "shaped": "ﺢﻴﺤﺻ ﻙﺍﺫ"
+  },
+  {
+    "address": "0x1C9DE0",
+    "translation": "يا أحمق!",
+    "shaped": "!ﻖﻤﺣﺃ ﺎﻳ"
+  },
+  {
+    "address": "0x1C9DE8",
+    "translation": "حسناً إنه",
+    "shaped": "ﻪﻧﺇ ﺎﻨﺴﺣ"
+  },
+  {
+    "address": "0x1C9DF1",
+    "translation": "يبدأ من هنا!",
+    "shaped": "!ﺎﻨﻫ ﻦﻣ ﺃﺪﺒﻳ"
+  },
+  {
+    "address": "0x1C9E00",
+    "translation": "حظاً موفقاً",
+    "shaped": "ﺎﻘﻓﻮﻣ ﺎﻈﺣ"
+  },
+  {
+    "address": "0x1C9E0B",
+    "translation": "ههه هي",
+    "shaped": "ﻲﻫ ﻪﻬﻫ"
+  },
+  {
+    "address": "0x1C9E18",
+    "translation": "اقضِ عليه",
+    "shaped": "ﻪﻴﻠﻋ ﺾﻗﺍ"
+  },
+  {
+    "address": "0x1C9E21",
+    "translation": "من فوق--",
+    "shaped": "--ﻕﻮﻓ ﻦﻣ"
+  },
+  {
+    "address": "0x1C9E30",
+    "translation": "انظر حولك!",
+    "shaped": "!ﻚﻟﻮﺣ ﺮﻈﻧﺍ"
+  },
+  {
+    "address": "0x1C9E3E",
+    "translation": "يبدأ الاختبار",
+    "shaped": "ﺭﺎﺒﺘﺧﻻﺍ ﺃﺪﺒﻳ"
+  },
+  {
+    "address": "0x1C9E52",
+    "translation": "يا رجل هذه",
+    "shaped": "ﻩﺬﻫ ﻞﺟﺭ ﺎﻳ"
+  },
+  {
+    "address": "0x1C9E5C",
+    "translation": "الحفرة نتنة!",
+    "shaped": "!ﺔﻨﺘﻧ ﺓﺮﻔﺤﻟﺍ"
+  },
+  {
+    "address": "0x1C9E68",
+    "translation": "أتساءل ما هو",
+    "shaped": "ﻮﻫ ﺎﻣ ﻝﺀﺎﺴﺗﺃ"
+  },
+  {
+    "address": "0x1C9E78",
+    "translation": "في الأسفل؟",
+    "shaped": "؟ﻞﻔﺳﻷﺍ ﻲﻓ"
+  },
+  {
+    "address": "0x1C9E88",
+    "translation": "سأرفس",
+    "shaped": "ﺲﻓﺭﺄﺳ"
+  },
+  {
+    "address": "0x1C9E97",
+    "translation": "رأسك يا دودة!",
+    "shaped": "!ﺓﺩﻭﺩ ﺎﻳ ﻚﺳﺃﺭ"
+  },
+  {
+    "address": "0x1C9EA6",
+    "translation": "لكمات",
+    "shaped": "ﺕﺎﻤﻜﻟ"
+  },
+  {
+    "address": "0x1C9EAF",
+    "translation": "أكياس -- رائع!",
+    "shaped": "!ﻊﺋﺍﺭ -- ﺱﺎﻴﻛﺃ"
+  },
+  {
+    "address": "0x1C9EBE",
+    "translation": "سطح البحر الجاف",
+    "shaped": "ﻑﺎﺠﻟﺍ ﺮﺤﺒﻟﺍ ﺢﻄﺳ"
+  },
+  {
+    "address": "0x1C9ED4",
+    "translation": "شعب زيلند المرجانية",
+    "shaped": "ﺔﻴﻧﺎﺟﺮﻤﻟﺍ ﺪﻨﻠﻳﺯ ﺐﻌﺷ"
+  },
+  {
+    "address": "0x1C9EE4",
+    "translation": "واو هذا النيزك",
+    "shaped": "ﻙﺰﻴﻨﻟﺍ ﺍﺬﻫ ﻭﺍﻭ"
+  },
+  {
+    "address": "0x1C9EF5",
+    "translation": "بالتأكيد أحدث ضررا!",
+    "shaped": "!ﺍﺭﺮﺿ ﺙﺪﺣﺃ ﺪﻴﻛﺄﺘﻟﺎﺑ"
+  },
+  {
+    "address": "0x1C9F0C",
+    "translation": "صور الأقمار الصنعية",
+    "shaped": "ﺔﻴﻌﻨﺼﻟﺍ ﺭﺎﻤﻗﻷﺍ ﺭﻮﺻ"
+  },
+  {
+    "address": "0x1C9F1D",
+    "translation": "أظهر بعض",
+    "shaped": "ﺾﻌﺑ ﺮﻬﻇﺃ"
+  },
+  {
+    "address": "0x1C9F27",
+    "translation": "مريب",
+    "shaped": "ﺐﻳﺮﻣ"
+  },
+  {
+    "address": "0x1C9F32",
+    "translation": "هيكلات هنا",
+    "shaped": "ﺎﻨﻫ ﺕﻼﻜﻴﻫ"
+  },
+  {
+    "address": "0x1C9F46",
+    "translation": "تفقد هذا",
+    "shaped": "ﺍﺬﻫ ﺪﻘﻔﺗ"
+  },
+  {
+    "address": "0x1C9F50",
+    "translation": "هذه الشعب!",
+    "shaped": "!ﺐﻌﺸﻟﺍ ﻩﺬﻫ"
+  },
+  {
+    "address": "0x1C9F5E",
+    "translation": "أبعد على الطول",
+    "shaped": "ﻝﻮﻄﻟﺍ ﻰﻠﻋ ﺪﻌﺑﺃ"
+  },
+  {
+    "address": "0x1C9F6E",
+    "translation": "يا رجل أنا أكره",
+    "shaped": "ﻩﺮﻛﺃ ﺎﻧﺃ ﻞﺟﺭ ﺎﻳ"
+  },
+  {
+    "address": "0x1C9F7A",
+    "translation": "طعام بحري!",
+    "shaped": "!ﻱﺮﺤﺑ ﻡﺎﻌﻃ"
+  },
+  {
+    "address": "0x1C9F84",
+    "translation": "هي إنها تصير",
+    "shaped": "ﺮﻴﺼﺗ ﺎﻬﻧﺇ ﻲﻫ"
+  },
+  {
+    "address": "0x1C9F96",
+    "translation": "ضيقة هنا!",
+    "shaped": "!ﺎﻨﻫ ﺔﻘﻴﺿ"
+  },
+  {
+    "address": "0x1C9FA6",
+    "translation": "فقط أطعمه",
+    "shaped": "ﻪﻤﻌﻃﺃ ﻂﻘﻓ"
+  },
+  {
+    "address": "0x1C9FB4",
+    "translation": "شيء ما",
+    "shaped": "ﺎﻣ ﺀﻲﺷ"
+  },
+  {
+    "address": "0x1C9FC2",
+    "translation": "التهم هذا!",
+    "shaped": "!ﺍﺬﻫ ﻢﻬﺘﻟﺍ"
+  },
+  {
+    "address": "0x1C9FD2",
+    "translation": "هم أنا لا",
+    "shaped": "ﻻ ﺎﻧﺃ ﻢﻫ"
+  },
+  {
+    "address": "0x1C9FDF",
+    "translation": "أظن أني أجب",
+    "shaped": "ﺐﺟﺃ ﻲﻧﺃ ﻦﻇﺃ"
+  },
+  {
+    "address": "0x1C9FEE",
+    "translation": "ألا ألمس",
+    "shaped": "ﺲﻤﻟﺃ ﻻﺃ"
+  },
+  {
+    "address": "0x1C9FFA",
+    "translation": "هؤلاء",
+    "shaped": "ﺀﻻﺆﻫ"
+  },
+  {
+    "address": "0x1CA004",
+    "translation": "لا يا عبقري",
+    "shaped": "ﻱﺮﻘﺒﻋ ﺎﻳ ﻻ"
+  },
+  {
+    "address": "0x1CA010",
+    "translation": "من الأفضل",
+    "shaped": "ﻞﻀﻓﻷﺍ ﻦﻣ"
+  },
+  {
+    "address": "0x1CA019",
+    "translation": "ألا تفعل!",
+    "shaped": "!ﻞﻌﻔﺗ ﻻﺃ"
+  },
+  {
+    "address": "0x1CA026",
+    "translation": "كهف -- رائع!",
+    "shaped": "!ﻊﺋﺍﺭ -- ﻒﻬﻛ"
+  },
+  {
+    "address": "0x1CA038",
+    "translation": "تباً! لقد أفسدتُ",
+    "shaped": "ﺕﺪﺴﻓﺃ ﺪﻘﻟ !ﺎﺒﺗ"
+  },
+  {
+    "address": "0x1CA048",
+    "translation": "الأمر مجدداً!",
+    "shaped": "!ﺍﺩﺪﺠﻣ ﺮﻣﻷﺍ"
+  },
+  {
+    "address": "0x1CA054",
+    "translation": "مقرف!",
+    "shaped": "!ﻑﺮﻘﻣ"
+  },
+  {
+    "address": "0x1CA05C",
+    "translation": "يا رودكيل، كم أعشقك",
+    "shaped": "ﻚﻘﺸﻋﺃ ﻢﻛ ،ﻞﻴﻛﺩﻭﺭ ﺎﻳ"
+  },
+  {
+    "address": "0x1CA06B",
+    "translation": "يا رفيقي البطل!",
+    "shaped": "!ﻞﻄﺒﻟﺍ ﻲﻘﻴﻓﺭ ﺎﻳ"
+  },
+  {
+    "address": "0x1CA076",
+    "translation": "طبعا فقط ألق",
+    "shaped": "ﻖﻟﺃ ﻂﻘﻓ ﺎﻌﺒﻃ"
+  },
+  {
+    "address": "0x1CA087",
+    "translation": "في بعض اللافا!",
+    "shaped": "!ﺎﻓﻼﻟﺍ ﺾﻌﺑ ﻲﻓ"
+  },
+  {
+    "address": "0x1CA096",
+    "translation": "تعال هنا يا وحش!",
+    "shaped": "!ﺶﺣﻭ ﺎﻳ ﺎﻨﻫ ﻝﺎﻌﺗ"
+  },
+  {
+    "address": "0x1CA0A6",
+    "translation": "اهدأ قليلاً",
+    "shaped": "ﻼﻴﻠﻗ ﺃﺪﻫﺍ"
+  },
+  {
+    "address": "0x1CA0B1",
+    "translation": "يا صاحبي!",
+    "shaped": "!ﻲﺒﺣﺎﺻ ﺎﻳ"
+  },
+  {
+    "address": "0x1CA0B8",
+    "translation": "مستحيل أن أقفز",
+    "shaped": "ﺰﻔﻗﺃ ﻥﺃ ﻞﻴﺤﺘﺴﻣ"
+  },
+  {
+    "address": "0x1CA0C8",
+    "translation": "إلى تلك الحفرة!",
+    "shaped": "!ﺓﺮﻔﺤﻟﺍ ﻚﻠﺗ ﻰﻟﺇ"
+  },
+  {
+    "address": "0x1CA0D4",
+    "translation": "هناك مفتاح",
+    "shaped": "ﺡﺎﺘﻔﻣ ﻙﺎﻨﻫ"
+  },
+  {
+    "address": "0x1CA0E5",
+    "translation": "على الجانب الآخر",
+    "shaped": "ﺮﺧﻵﺍ ﺐﻧﺎﺠﻟﺍ ﻰﻠﻋ"
+  },
+  {
+    "address": "0x1CA0FC",
+    "translation": "ومن تكونون",
+    "shaped": "ﻥﻮﻧﻮﻜﺗ ﻦﻣﻭ"
+  },
+  {
+    "address": "0x1CA108",
+    "translation": "أنتم يا رفاق؟",
+    "shaped": "؟ﻕﺎﻓﺭ ﺎﻳ ﻢﺘﻧﺃ"
+  },
+  {
+    "address": "0x1CA116",
+    "translation": "مورتوس لا يهدأ",
+    "shaped": "ﺃﺪﻬﻳ ﻻ ﺱﻮﺗﺭﻮﻣ"
+  },
+  {
+    "address": "0x1CA120",
+    "translation": "عن إرسالكم!",
+    "shaped": "!ﻢﻜﻟﺎﺳﺭﺇ ﻦﻋ"
+  },
+  {
+    "address": "0x1CA130",
+    "translation": "تباً!",
+    "shaped": "!ﺎﺒﺗ"
+  },
+  {
+    "address": "0x1CA138",
+    "translation": "أرى بصيص ضوء",
+    "shaped": "ﺀﻮﺿ ﺺﻴﺼﺑ ﻯﺭﺃ"
+  },
+  {
+    "address": "0x1CA148",
+    "translation": "عند نهاية",
+    "shaped": "ﺔﻳﺎﻬﻧ ﺪﻨﻋ"
+  },
+  {
+    "address": "0x1CA156",
+    "translation": "النفق!",
+    "shaped": "!ﻖﻔﻨﻟﺍ"
+  },
+  {
+    "address": "0x1CA164",
+    "translation": "على الجانب الآخر",
+    "shaped": "ﺮﺧﻵﺍ ﺐﻧﺎﺠﻟﺍ ﻰﻠﻋ"
+  },
+  {
+    "address": "0x1CA17A",
+    "translation": "مقبرة سفن",
+    "shaped": "ﻦﻔﺳ ﺓﺮﺒﻘﻣ"
+  },
+  {
+    "address": "0x1CA186",
+    "translation": "غارقة ضخمة!",
+    "shaped": "!ﺔﻤﺨﺿ ﺔﻗﺭﺎﻏ"
+  },
+  {
+    "address": "0x1CA194",
+    "translation": "علي أن أحصل",
+    "shaped": "ﻞﺼﺣﺃ ﻥﺃ ﻲﻠﻋ"
+  },
+  {
+    "address": "0x1CA1A2",
+    "translation": "إلى السفن",
+    "shaped": "ﻦﻔﺴﻟﺍ ﻰﻟﺇ"
+  },
+  {
+    "address": "0x1CA1B2",
+    "translation": "نحن فضائيون",
+    "shaped": "ﻥﻮﻴﺋﺎﻀﻓ ﻦﺤﻧ"
+  },
+  {
+    "address": "0x1CA1BE",
+    "translation": "متمردون...",
+    "shaped": "...ﻥﻭﺩﺮﻤﺘﻣ"
+  },
+  {
+    "address": "0x1CA1CC",
+    "translation": "هذا الكوكب",
+    "shaped": "ﺐﻛﻮﻜﻟﺍ ﺍﺬﻫ"
+  },
+  {
+    "address": "0x1CA1D8",
+    "translation": "همم، هل يُفترض",
+    "shaped": "ﺽﺮﺘﻔﻳ ﻞﻫ ،ﻢﻤﻫ"
+  },
+  {
+    "address": "0x1CA1E8",
+    "translation": "دونك",
+    "shaped": "ﻚﻧﻭﺩ"
+  },
+  {
+    "address": "0x1CA1F4",
+    "translation": "أيها البشر!",
+    "shaped": "!ﺮﺸﺒﻟﺍ ﺎﻬﻳﺃ"
+  },
+  {
+    "address": "0x1CA1FE",
+    "translation": "مرحباً يا مسخ!",
+    "shaped": "!ﺦﺴﻣ ﺎﻳ ﺎﺒﺣﺮﻣ"
+  },
+  {
+    "address": "0x1CA20E",
+    "translation": "همم، هل يُفترض",
+    "shaped": "ﺽﺮﺘﻔﻳ ﻞﻫ ،ﻢﻤﻫ"
+  },
+  {
+    "address": "0x1CA21D",
+    "translation": "بهذا الشيء",
+    "shaped": "ﺀﻲﺸﻟﺍ ﺍﺬﻬﺑ"
+  },
+  {
+    "address": "0x1CA229",
+    "translation": "أن يوقفني؟",
+    "shaped": "؟ﻲﻨﻔﻗﻮﻳ ﻥﺃ"
+  },
+  {
+    "address": "0x1CA234",
+    "translation": "اللغم",
+    "shaped": "ﻢﻐﻠﻟﺍ"
+  },
+  {
+    "address": "0x1CA23D",
+    "translation": "قد يحمل",
+    "shaped": "ﻞﻤﺤﻳ ﺪﻗ"
+  },
+  {
+    "address": "0x1CA249",
+    "translation": "ولاعة",
+    "shaped": "ﺔﻋﻻﻭ"
+  },
+  {
+    "address": "0x1CA253",
+    "translation": "مخلوق",
+    "shaped": "ﻕﻮﻠﺨﻣ"
+  },
+  {
+    "address": "0x1CA25E",
+    "translation": "طريق مختصر",
+    "shaped": "ﺮﺼﺘﺨﻣ ﻖﻳﺮﻃ"
+  },
+  {
+    "address": "0x1CA268",
+    "translation": "ممتاز يا صديقي!",
+    "shaped": "!ﻲﻘﻳﺪﺻ ﺎﻳ ﺯﺎﺘﻤﻣ"
+  },
+  {
+    "address": "0x1CA284",
+    "translation": "مرسى السفن الميتة",
+    "shaped": "ﺔﺘﻴﻤﻟﺍ ﻦﻔﺴﻟﺍ ﻰﺳﺮﻣ"
+  },
+  {
+    "address": "0x1CA294",
+    "translation": "المكان مرعب ومريب!",
+    "shaped": "!ﺐﻳﺮﻣﻭ ﺐﻋﺮﻣ ﻥﺎﻜﻤﻟﺍ"
+  },
+  {
+    "address": "0x1CA2A8",
+    "translation": "آه فهمت",
+    "shaped": "ﺖﻤﻬﻓ ﻩﺁ"
+  },
+  {
+    "address": "0x1CA2B2",
+    "translation": "بعض البضائع!",
+    "shaped": "!ﻊﺋﺎﻀﺒﻟﺍ ﺾﻌﺑ"
+  },
+  {
+    "address": "0x1CA2C0",
+    "translation": "انتبه لخطوتك!",
+    "shaped": "!ﻚﺗﻮﻄﺨﻟ ﻪﺒﺘﻧﺍ"
+  },
+  {
+    "address": "0x1CA2D4",
+    "translation": "جيز شكرا!",
+    "shaped": "!ﺍﺮﻜﺷ ﺰﻴﺟ"
+  },
+  {
+    "address": "0x1CA2E2",
+    "translation": "هذا يبدو",
+    "shaped": "ﻭﺪﺒﻳ ﺍﺬﻫ"
+  },
+  {
+    "address": "0x1CA2ED",
+    "translation": "جدي جدا!",
+    "shaped": "!ﺍﺪﺟ ﻱﺪﺟ"
+  },
+  {
+    "address": "0x1CA2FE",
+    "translation": "احتجنا إلى",
+    "shaped": "ﻰﻟﺇ ﺎﻨﺠﺘﺣﺍ"
+  },
+  {
+    "address": "0x1CA308",
+    "translation": "موطن جديد",
+    "shaped": "ﺪﻳﺪﺟ ﻦﻃﻮﻣ"
+  },
+  {
+    "address": "0x1CA314",
+    "translation": "لكن نيزكنا",
+    "shaped": "ﺎﻨﻛﺰﻴﻧ ﻦﻜﻟ"
+  },
+  {
+    "address": "0x1CA323",
+    "translation": "الهجوم فشل!",
+    "shaped": "!ﻞﺸﻓ ﻡﻮﺠﻬﻟﺍ"
+  },
+  {
+    "address": "0x1CA334",
+    "translation": "أنتم أيها البشر",
+    "shaped": "ﺮﺸﺒﻟﺍ ﺎﻬﻳﺃ ﻢﺘﻧﺃ"
+  },
+  {
+    "address": "0x1CA33F",
+    "translation": "نجا",
+    "shaped": "ﺎﺠﻧ"
+  },
+  {
+    "address": "0x1CA34C",
+    "translation": "لكن الآن يا",
+    "shaped": "ﺎﻳ ﻥﻵﺍ ﻦﻜﻟ"
+  },
+  {
+    "address": "0x1CA359",
+    "translation": "انتهى الوقت!",
+    "shaped": "!ﺖﻗﻮﻟﺍ ﻰﻬﺘﻧﺍ"
+  },
+  {
+    "address": "0x1CA368",
+    "translation": "ما الذي تدبرونه",
+    "shaped": "ﻪﻧﻭﺮﺑﺪﺗ ﻱﺬﻟﺍ ﺎﻣ"
+  },
+  {
+    "address": "0x1CA375",
+    "translation": "أيها الأغبياء؟",
+    "shaped": "؟ﺀﺎﻴﺒﻏﻷﺍ ﺎﻬﻳﺃ"
+  },
+  {
+    "address": "0x1CA384",
+    "translation": "نحن نلتقط",
+    "shaped": "ﻂﻘﺘﻠﻧ ﻦﺤﻧ"
+  },
+  {
+    "address": "0x1CA395",
+    "translation": "مستويات عالية من",
+    "shaped": "ﻦﻣ ﺔﻴﻟﺎﻋ ﺕﺎﻳﻮﺘﺴﻣ"
+  },
+  {
+    "address": "0x1CA3A4",
+    "translation": "إشعاع نو-كاي!",
+    "shaped": "!ﻱﺎﻛ-ﻮﻧ ﻉﺎﻌﺷﺇ"
+  },
+  {
+    "address": "0x1CA3B6",
+    "translation": "داخل أكبر ناقلة بضاعة",
+    "shaped": "ﺔﻋﺎﻀﺑ ﺔﻠﻗﺎﻧ ﺮﺒﻛﺃ ﻞﺧﺍﺩ"
+  },
+  {
+    "address": "0x1CA3D4",
+    "translation": "هم يبدو كأن",
+    "shaped": "ﻥﺄﻛ ﻭﺪﺒﻳ ﻢﻫ"
+  },
+  {
+    "address": "0x1CA3E4",
+    "translation": "مصنعا ما؟",
+    "shaped": "؟ﺎﻣ ﺎﻌﻨﺼﻣ"
+  },
+  {
+    "address": "0x1CA3F4",
+    "translation": "يجب أن أذهب",
+    "shaped": "ﺐﻫﺫﺃ ﻥﺃ ﺐﺠﻳ"
+  },
+  {
+    "address": "0x1CA3FD",
+    "translation": "أبعد إلى الداخل",
+    "shaped": "ﻞﺧﺍﺪﻟﺍ ﻰﻟﺇ ﺪﻌﺑﺃ"
+  },
+  {
+    "address": "0x1CA40C",
+    "translation": "على السطح",
+    "shaped": "ﺢﻄﺴﻟﺍ ﻰﻠﻋ"
+  },
+  {
+    "address": "0x1CA416",
+    "translation": "يا رجل أنا لا",
+    "shaped": "ﻻ ﺎﻧﺃ ﻞﺟﺭ ﺎﻳ"
+  },
+  {
+    "address": "0x1CA423",
+    "translation": "أتعلم؟",
+    "shaped": "؟ﻢﻠﻌﺗﺃ"
+  },
+  {
+    "address": "0x1CA42C",
+    "translation": "عليك أن",
+    "shaped": "ﻥﺃ ﻚﻴﻠﻋ"
+  },
+  {
+    "address": "0x1CA436",
+    "translation": "تدخل إلى",
+    "shaped": "ﻰﻟﺇ ﻞﺧﺪﺗ"
+  },
+  {
+    "address": "0x1CA442",
+    "translation": "الداخل",
+    "shaped": "ﻞﺧﺍﺪﻟﺍ"
+  },
+  {
+    "address": "0x1CA44E",
+    "translation": "ما ذاك؟ لغم",
+    "shaped": "ﻢﻐﻟ ؟ﻙﺍﺫ ﺎﻣ"
+  },
+  {
+    "address": "0x1CA462",
+    "translation": "بدون صواميل؟",
+    "shaped": "؟ﻞﻴﻣﺍﻮﺻ ﻥﻭﺪﺑ"
+  },
+  {
+    "address": "0x1CA472",
+    "translation": "بكل هذا؟",
+    "shaped": "؟ﺍﺬﻫ ﻞﻜﺑ"
+  },
+  {
+    "address": "0x1CA483",
+    "translation": "أنها تحمل لكمة!",
+    "shaped": "!ﺔﻤﻜﻟ ﻞﻤﺤﺗ ﺎﻬﻧﺃ"
+  },
+  {
+    "address": "0x1CA498",
+    "translation": "الغرفة التالية!",
+    "shaped": "!ﺔﻴﻟﺎﺘﻟﺍ ﺔﻓﺮﻐﻟﺍ"
+  },
+  {
+    "address": "0x1CA4A4",
+    "translation": "سحقاً؟",
+    "shaped": "؟ﺎﻘﺤﺳ"
+  },
+  {
+    "address": "0x1CA4AC",
+    "translation": "لا",
+    "shaped": "ﻻ"
+  },
+  {
+    "address": "0x1CA4B2",
+    "translation": "تفسد الأمر!",
+    "shaped": "!ﺮﻣﻷﺍ ﺪﺴﻔﺗ"
+  },
+  {
+    "address": "0x1CA4BE",
+    "translation": "أليسا إنها مورتوس",
+    "shaped": "ﺱﻮﺗﺭﻮﻣ ﺎﻬﻧﺇ ﺎﺴﻴﻟﺃ"
+  },
+  {
+    "address": "0x1CA4D3",
+    "translation": "مصنع الأسلحة!",
+    "shaped": "!ﺔﺤﻠﺳﻷﺍ ﻊﻨﺼﻣ"
+  },
+  {
+    "address": "0x1CA4E6",
+    "translation": "علينا أن نفجر",
+    "shaped": "ﺮﺠﻔﻧ ﻥﺃ ﺎﻨﻴﻠﻋ"
+  },
+  {
+    "address": "0x1CA4F4",
+    "translation": "هذا المكان!",
+    "shaped": "!ﻥﺎﻜﻤﻟﺍ ﺍﺬﻫ"
+  },
+  {
+    "address": "0x1CA502",
+    "translation": "معها للجحيم!",
+    "shaped": "!ﻢﻴﺤﺠﻠﻟ ﺎﻬﻌﻣ"
+  },
+  {
+    "address": "0x1CA511",
+    "translation": "الحياة البشرية عن",
+    "shaped": "ﻦﻋ ﺔﻳﺮﺸﺒﻟﺍ ﺓﺎﻴﺤﻟﺍ"
+  },
+  {
+    "address": "0x1CA520",
+    "translation": "هذا الكوكب!",
+    "shaped": "!ﺐﻛﻮﻜﻟﺍ ﺍﺬﻫ"
+  },
+  {
+    "address": "0x1CA52E",
+    "translation": "سكيتش هذا هو",
+    "shaped": "ﻮﻫ ﺍﺬﻫ ﺶﺘﻴﻜﺳ"
+  },
+  {
+    "address": "0x1CA53E",
+    "translation": "كارثة كبرى!",
+    "shaped": "!ﻯﺮﺒﻛ ﺔﺛﺭﺎﻛ"
+  },
+  {
+    "address": "0x1CA54A",
+    "translation": "هناك قنابل نووية في",
+    "shaped": "ﻲﻓ ﺔﻳﻭﻮﻧ ﻞﺑﺎﻨﻗ ﻙﺎﻨﻫ"
+  },
+  {
+    "address": "0x1CA55C",
+    "translation": "هناك في مكان ما!",
+    "shaped": "!ﺎﻣ ﻥﺎﻜﻣ ﻲﻓ ﻙﺎﻨﻫ"
+  },
+  {
+    "address": "0x1CA56E",
+    "translation": "خطتنا ست",
+    "shaped": "ﺖﺳ ﺎﻨﺘﻄﺧ"
+  },
+  {
+    "address": "0x1CA57C",
+    "translation": "تنفذ!",
+    "shaped": "!ﺬﻔﻨﺗ"
+  },
+  {
+    "address": "0x1CA58A",
+    "translation": "لن يكون إن أستطعت",
+    "shaped": "ﺖﻌﻄﺘﺳﺃ ﻥﺇ ﻥﻮﻜﻳ ﻦﻟ"
+  },
+  {
+    "address": "0x1CA597",
+    "translation": "ساعدني",
+    "shaped": "ﻲﻧﺪﻋﺎﺳ"
+  },
+  {
+    "address": "0x1CA5A4",
+    "translation": "أنا أطير إلى الداخل",
+    "shaped": "ﻞﺧﺍﺪﻟﺍ ﻰﻟﺇ ﺮﻴﻃﺃ ﺎﻧﺃ"
+  },
+  {
+    "address": "0x1CA5B6",
+    "translation": "سأكون",
+    "shaped": "ﻥﻮﻛﺄﺳ"
+  },
+  {
+    "address": "0x1CA5BE",
+    "translation": "هناك قريبا!",
+    "shaped": "!ﺎﺒﻳﺮﻗ ﻙﺎﻨﻫ"
+  },
+  {
+    "address": "0x1CA5CE",
+    "translation": "نهاية الهيكل",
+    "shaped": "ﻞﻜﻴﻬﻟﺍ ﺔﻳﺎﻬﻧ"
+  },
+  {
+    "address": "0x1CA5DC",
+    "translation": "ما هذا",
+    "shaped": "ﺍﺬﻫ ﺎﻣ"
+  },
+  {
+    "address": "0x1CA5E8",
+    "translation": "صوت همهمة؟",
+    "shaped": "؟ﺔﻤﻬﻤﻫ ﺕﻮﺻ"
+  },
+  {
+    "address": "0x1CA5F8",
+    "translation": "يأتي من",
+    "shaped": "ﻦﻣ ﻲﺗﺄﻳ"
+  },
+  {
+    "address": "0x1CA606",
+    "translation": "خلف هذا الباب",
+    "shaped": "ﺏﺎﺒﻟﺍ ﺍﺬﻫ ﻒﻠﺧ"
+  },
+  {
+    "address": "0x1CA61C",
+    "translation": "النووي، جاهز للإطلاق!",
+    "shaped": "!ﻕﻼﻃﻺﻟ ﺰﻫﺎﺟ ،ﻱﻭﻮﻨﻟﺍ"
+  },
+  {
+    "address": "0x1CA634",
+    "translation": "تباً؟",
+    "shaped": "؟ﺎﺒﺗ"
+  },
+  {
+    "address": "0x1CA63C",
+    "translation": "وما شأني أنا",
+    "shaped": "ﺎﻧﺃ ﻲﻧﺄﺷ ﺎﻣﻭ"
+  },
+  {
+    "address": "0x1CA64C",
+    "translation": "بكل هذا؟",
+    "shaped": "؟ﺍﺬﻫ ﻞﻜﺑ"
+  },
+  {
+    "address": "0x1CA65E",
+    "translation": "أوف! وصلت في",
+    "shaped": "ﻲﻓ ﺖﻠﺻﻭ !ﻑﻭﺃ"
+  },
+  {
+    "address": "0x1CA66E",
+    "translation": "الوقت المناسب...",
+    "shaped": "...ﺐﺳﺎﻨﻤﻟﺍ ﺖﻗﻮﻟﺍ"
+  },
+  {
+    "address": "0x1CA67E",
+    "translation": "ابق مكانك علي",
+    "shaped": "ﻲﻠﻋ ﻚﻧﺎﻜﻣ ﻖﺑﺍ"
+  },
+  {
+    "address": "0x1CA690",
+    "translation": "إزالة تسليح هذا الشيء!",
+    "shaped": "!ﺀﻲﺸﻟﺍ ﺍﺬﻫ ﺢﻴﻠﺴﺗ ﺔﻟﺍﺯﺇ"
+  },
+  {
+    "address": "0x1CA6A4",
+    "translation": "تعالي إلى هنا!",
+    "shaped": "!ﺎﻨﻫ ﻰﻟﺇ ﻲﻟﺎﻌﺗ"
+  },
+  {
+    "address": "0x1CA6BA",
+    "translation": "هذا النووي سيمزق",
+    "shaped": "ﻕﺰﻤﻴﺳ ﻱﻭﻮﻨﻟﺍ ﺍﺬﻫ"
+  },
+  {
+    "address": "0x1CA6C9",
+    "translation": "إمبراطوريتك بالكامل",
+    "shaped": "ﻞﻣﺎﻜﻟﺎﺑ ﻚﺘﻳﺭﻮﻃﺍﺮﺒﻣﺇ"
+  },
+  {
+    "address": "0x1CA6DA",
+    "translation": "إلى أشلاء!",
+    "shaped": "!ﺀﻼﺷﺃ ﻰﻟﺇ"
+  },
+  {
+    "address": "0x1CA6E6",
+    "translation": "وستذهبين أنتِ",
+    "shaped": "ﺖﻧﺃ ﻦﻴﺒﻫﺬﺘﺳﻭ"
+  },
+  {
+    "address": "0x1CA6F4",
+    "translation": "معها للجحيم!",
+    "shaped": "!ﻢﻴﺤﺠﻠﻟ ﺎﻬﻌﻣ"
+  },
+  {
+    "address": "0x1CA704",
+    "translation": "هنا املأها!",
+    "shaped": "!ﺎﻫﻸﻣﺍ ﺎﻨﻫ"
+  },
+  {
+    "address": "0x1CA718",
+    "translation": "؟",
+    "shaped": "؟"
+  },
+  {
+    "address": "0x1CA720",
+    "translation": "ما الأمر",
+    "shaped": "ﺮﻣﻷﺍ ﺎﻣ"
+  },
+  {
+    "address": "0x1CA732",
+    "translation": "الآن يا سكيتش؟",
+    "shaped": "؟ﺶﺘﻴﻜﺳ ﺎﻳ ﻥﻵﺍ"
+  },
+  {
+    "address": "0x1CA740",
+    "translation": "هل جبنتَ الآن؟",
+    "shaped": "؟ﻥﻵﺍ ﺖﻨﺒﺟ ﻞﻫ"
+  },
+  {
+    "address": "0x1CA752",
+    "translation": "خلني أرى كيف",
+    "shaped": "ﻒﻴﻛ ﻯﺭﺃ ﻲﻨﻠﺧ"
+  },
+  {
+    "address": "0x1CA760",
+    "translation": "جيد أنت حقا!",
+    "shaped": "!ﺎﻘﺣ ﺖﻧﺃ ﺪﻴﺟ"
+  },
+  {
+    "address": "0x1CA776",
+    "translation": "سأريك الجبان،",
+    "shaped": "،ﻥﺎﺒﺠﻟﺍ ﻚﻳﺭﺄﺳ"
+  },
+  {
+    "address": "0x1CA784",
+    "translation": "أيها المسخ!",
+    "shaped": "!ﺦﺴﻤﻟﺍ ﺎﻬﻳﺃ"
+  },
+  {
+    "address": "0x1CA78E",
+    "translation": "بسرعة اضرب",
+    "shaped": "ﺏﺮﺿﺍ ﺔﻋﺮﺴﺑ"
+  },
+  {
+    "address": "0x1CA799",
+    "translation": "المفتاح!",
+    "shaped": "!ﺡﺎﺘﻔﻤﻟﺍ"
+  },
+  {
+    "address": "0x1CA7A6",
+    "translation": "مغناطيس",
+    "shaped": "ﺲﻴﻃﺎﻨﻐﻣ"
+  },
+  {
+    "address": "0x1CA7AF",
+    "translation": "رافعة؟",
+    "shaped": "؟ﺔﻌﻓﺍﺭ"
+  },
+  {
+    "address": "0x1CA7B8",
+    "translation": "يبدو كلغم",
+    "shaped": "ﻢﻐﻠﻛ ﻭﺪﺒﻳ"
+  },
+  {
+    "address": "0x1CA7CA",
+    "translation": "دون صمامات؟",
+    "shaped": "؟ﺕﺎﻣﺎﻤﺻ ﻥﻭﺩ"
+  },
+  {
+    "address": "0x1CA7DA",
+    "translation": "ما ألم تستطع",
+    "shaped": "ﻊﻄﺘﺴﺗ ﻢﻟﺃ ﺎﻣ"
+  },
+  {
+    "address": "0x1CA7E9",
+    "translation": "أن تحمل الحملا؟",
+    "shaped": "؟ﻼﻤﺤﻟﺍ ﻞﻤﺤﺗ ﻥﺃ"
+  },
+  {
+    "address": "0x1CA7FA",
+    "translation": "هذا واحد",
+    "shaped": "ﺪﺣﺍﻭ ﺍﺬﻫ"
+  },
+  {
+    "address": "0x1CA806",
+    "translation": "باب ثقيل الوزن",
+    "shaped": "ﻥﺯﻮﻟﺍ ﻞﻴﻘﺛ ﺏﺎﺑ"
+  },
+  {
+    "address": "0x1CA818",
+    "translation": "أوووف",
+    "shaped": "ﻑﻭﻭﻭﺃ"
+  },
+  {
+    "address": "0x1CA81F",
+    "translation": "رأسي!",
+    "shaped": "!ﻲﺳﺃﺭ"
+  },
+  {
+    "address": "0x1CA82C",
+    "translation": "ها ها!",
+    "shaped": "!ﺎﻫ ﺎﻫ"
+  },
+  {
+    "address": "0x1CA836",
+    "translation": "لا تلمسني!",
+    "shaped": "!ﻲﻨﺴﻤﻠﺗ ﻻ"
+  },
+  {
+    "address": "0x1CA848",
+    "translation": "أيها الفاشل!",
+    "shaped": "!ﻞﺷﺎﻔﻟﺍ ﺎﻬﻳﺃ"
+  },
+  {
+    "address": "0x1CA852",
+    "translation": "أنا قادم إليك!",
+    "shaped": "!ﻚﻴﻟﺇ ﻡﺩﺎﻗ ﺎﻧﺃ"
+  },
+  {
+    "address": "0x1CA864",
+    "translation": "محاولة جيدة!",
+    "shaped": "!ﺓﺪﻴﺟ ﺔﻟﻭﺎﺤﻣ"
+  },
+  {
+    "address": "0x1CA872",
+    "translation": "خذ هذه!",
+    "shaped": "!ﻩﺬﻫ ﺬﺧ"
+  },
+  {
+    "address": "0x1CA880",
+    "translation": "إلى الأعلى!",
+    "shaped": "!ﻰﻠﻋﻷﺍ ﻰﻟﺇ"
+  },
+  {
+    "address": "0x1CA88C",
+    "translation": "تعال هنا!",
+    "shaped": "!ﺎﻨﻫ ﻝﺎﻌﺗ"
+  },
+  {
+    "address": "0x1CA89A",
+    "translation": "ابتعد عني!",
+    "shaped": "!ﻲﻨﻋ ﺪﻌﺘﺑﺍ"
+  },
+  {
+    "address": "0x1CA8A8",
+    "translation": "انتبه أين",
+    "shaped": "ﻦﻳﺃ ﻪﺒﺘﻧﺍ"
+  },
+  {
+    "address": "0x1CA8B4",
+    "translation": "تضع قدميك!",
+    "shaped": "!ﻚﻴﻣﺪﻗ ﻊﻀﺗ"
+  },
+  {
+    "address": "0x1CA8C6",
+    "translation": "احترس!",
+    "shaped": "!ﺱﺮﺘﺣﺍ"
+  },
+  {
+    "address": "0x1CA8D2",
+    "translation": "أجسادنا",
+    "shaped": "ﺎﻧﺩﺎﺴﺟﺃ"
+  },
+  {
+    "address": "0x1CA8DF",
+    "translation": "لزجة ومرنة...",
+    "shaped": "...ﺔﻧﺮﻣﻭ ﺔﺟﺰﻟ"
+  },
+  {
+    "address": "0x1CA8EE",
+    "translation": "انزل إلى هنا",
+    "shaped": "ﺎﻨﻫ ﻰﻟﺇ ﻝﺰﻧﺍ"
+  },
+  {
+    "address": "0x1CA8FA",
+    "translation": "يا جبان!",
+    "shaped": "!ﻥﺎﺒﺟ ﺎﻳ"
+  },
+  {
+    "address": "0x1CA90A",
+    "translation": "تراجع!",
+    "shaped": "!ﻊﺟﺍﺮﺗ"
+  },
+  {
+    "address": "0x1CA916",
+    "translation": "ممنوع الفئران",
+    "shaped": "ﻥﺍﺮﺌﻔﻟﺍ ﻉﻮﻨﻤﻣ"
+  },
+  {
+    "address": "0x1CA91E",
+    "translation": "حول هنا!",
+    "shaped": "!ﺎﻨﻫ ﻝﻮﺣ"
+  },
+  {
+    "address": "0x1CA92C",
+    "translation": "احترز يا شريك!",
+    "shaped": "!ﻚﻳﺮﺷ ﺎﻳ ﺯﺮﺘﺣﺍ"
+  },
+  {
+    "address": "0x1CA940",
+    "translation": "الآن ماذا؟",
+    "shaped": "؟ﺍﺫﺎﻣ ﻥﻵﺍ"
+  },
+  {
+    "address": "0x1CA94E",
+    "translation": "هيا بنا!",
+    "shaped": "!ﺎﻨﺑ ﺎﻴﻫ"
+  },
+  {
+    "address": "0x1CA958",
+    "translation": "تعال إلى أبيك!",
+    "shaped": "!ﻚﻴﺑﺃ ﻰﻟﺇ ﻝﺎﻌﺗ"
+  },
+  {
+    "address": "0x1CA968",
+    "translation": "ما المشكلة",
+    "shaped": "ﺔﻠﻜﺸﻤﻟﺍ ﺎﻣ"
+  },
+  {
+    "address": "0x1CA973",
+    "translation": "هنا؟",
+    "shaped": "؟ﺎﻨﻫ"
+  },
+  {
+    "address": "0x1CA97C",
+    "translation": "دعني أكسر",
+    "shaped": "ﺮﺴﻛﺃ ﻲﻨﻋﺩ"
+  },
+  {
+    "address": "0x1CA988",
+    "translation": "أضلاعك!",
+    "shaped": "!ﻚﻋﻼﺿﺃ"
+  },
+  {
+    "address": "0x1CA994",
+    "translation": "توقف عن ذاك!",
+    "shaped": "!ﻙﺍﺫ ﻦﻋ ﻒﻗﻮﺗ"
+  },
+  {
+    "address": "0x1CA9A2",
+    "translation": "خدعتني",
+    "shaped": "ﻲﻨﺘﻋﺪﺧ"
+  },
+  {
+    "address": "0x1CA9AE",
+    "translation": "أيها المخادع!",
+    "shaped": "!ﻉﺩﺎﺨﻤﻟﺍ ﺎﻬﻳﺃ"
+  },
+  {
+    "address": "0x1CA9BA",
+    "translation": "تتصنع؟",
+    "shaped": "؟ﻊﻨﺼﺘﺗ"
+  },
+  {
+    "address": "0x1CA9CC",
+    "translation": "قتالك ممل",
+    "shaped": "ﻞﻤﻣ ﻚﻟﺎﺘﻗ"
+  },
+  {
+    "address": "0x1CA9D4",
+    "translation": "للغاية...",
+    "shaped": "...ﺔﻳﺎﻐﻠﻟ"
+  },
+  {
+    "address": "0x1CA9E2",
+    "translation": "أمسكتني!",
+    "shaped": "!ﻲﻨﺘﻜﺴﻣﺃ"
+  },
+  {
+    "address": "0x1CA9F0",
+    "translation": "آاااه!@#",
+    "shaped": "#@!ﻩﺍﺍﺍﺁ"
+  },
+  {
+    "address": "0x1CA9FC",
+    "translation": "هنا!",
+    "shaped": "!ﺎﻨﻫ"
+  },
+  {
+    "address": "0x1CAA08",
+    "translation": "سعال سعال",
+    "shaped": "ﻝﺎﻌﺳ ﻝﺎﻌﺳ"
+  },
+  {
+    "address": "0x1CAA2A",
+    "translation": "صرخة!",
+    "shaped": "!ﺔﺧﺮﺻ"
+  },
+  {
+    "address": "0x1CAA34",
+    "translation": "آاااارغ!",
+    "shaped": "!ﻍﺭﺍﺍﺍﺍﺁ"
+  },
+  {
+    "address": "0x1CAA44",
+    "translation": "إيه؟",
+    "shaped": "؟ﻪﻳﺇ"
+  },
+  {
+    "address": "0x1CAA4C",
+    "translation": "ليس هذه المرة!",
+    "shaped": "!ﺓﺮﻤﻟﺍ ﻩﺬﻫ ﺲﻴﻟ"
+  },
+  {
+    "address": "0x1CAA5C",
+    "translation": "انزل إلى هنا",
+    "shaped": "ﺎﻨﻫ ﻰﻟﺇ ﻝﺰﻧﺍ"
+  },
+  {
+    "address": "0x1CAA6A",
+    "translation": "يا أحمق!",
+    "shaped": "!ﻖﻤﺣﺃ ﺎﻳ"
+  },
+  {
+    "address": "0x1CAA78",
+    "translation": "هيا بنا!",
+    "shaped": "!ﺎﻨﺑ ﺎﻴﻫ"
+  },
+  {
+    "address": "0x1CAA82",
+    "translation": "سأكسر",
+    "shaped": "ﺮﺴﻛﺄﺳ"
+  },
+  {
+    "address": "0x1CAA92",
+    "translation": "ساقيك!",
+    "shaped": "!ﻚﻴﻗﺎﺳ"
+  },
+  {
+    "address": "0x1CAAA0",
+    "translation": "دعني أرى",
+    "shaped": "ﻯﺭﺃ ﻲﻨﻋﺩ"
+  },
+  {
+    "address": "0x1CAAAA",
+    "translation": "قوتك!",
+    "shaped": "!ﻚﺗﻮﻗ"
+  },
+  {
+    "address": "0x1CAAB6",
+    "translation": "يا سكيتش -- التقط!",
+    "shaped": "!ﻂﻘﺘﻟﺍ -- ﺶﺘﻴﻜﺳ ﺎﻳ"
+  },
+  {
+    "address": "0x1CAACC",
+    "translation": "تجاوز هذا!",
+    "shaped": "!ﺍﺬﻫ ﺯﻭﺎﺠﺗ"
+  },
+  {
+    "address": "0x1CAAD8",
+    "translation": "كررها",
+    "shaped": "ﺎﻫﺭﺮﻛ"
+  },
+  {
+    "address": "0x1CAAE0",
+    "translation": "مرة أخرى!",
+    "shaped": "!ﻯﺮﺧﺃ ﺓﺮﻣ"
+  },
+  {
+    "address": "0x1CAAEC",
+    "translation": "هذا مؤلم",
+    "shaped": "ﻢﻟﺆﻣ ﺍﺬﻫ"
+  },
+  {
+    "address": "0x1CAAF7",
+    "translation": "أيها البشري!",
+    "shaped": "!ﻱﺮﺸﺒﻟﺍ ﺎﻬﻳﺃ"
+  },
+  {
+    "address": "0x1CAB00",
+    "translation": "أووووغ!",
+    "shaped": "!ﻍﻭﻭﻭﻭﺃ"
+  },
+  {
+    "address": "0x1CAB0A",
+    "translation": "تعال هنا يا بشري!",
+    "shaped": "!ﻱﺮﺸﺑ ﺎﻳ ﺎﻨﻫ ﻝﺎﻌﺗ"
+  },
+  {
+    "address": "0x1CAB1A",
+    "translation": "اغرب عن وجهي!",
+    "shaped": "!ﻲﻬﺟﻭ ﻦﻋ ﺏﺮﻏﺍ"
+  },
+  {
+    "address": "0x1CAB26",
+    "translation": "؟",
+    "shaped": "؟"
+  },
+  {
+    "address": "0x1CAB2E",
+    "translation": "سأسحقك",
+    "shaped": "ﻚﻘﺤﺳﺄﺳ"
+  },
+  {
+    "address": "0x1CAB39",
+    "translation": "هذا القارض!",
+    "shaped": "!ﺽﺭﺎﻘﻟﺍ ﺍﺬﻫ"
+  },
+  {
+    "address": "0x1CAB48",
+    "translation": "آآآخ! كشفت",
+    "shaped": "ﺖﻔﺸﻛ !ﺥﺁﺁﺁ"
+  },
+  {
+    "address": "0x1CAB58",
+    "translation": "نقطة ضعفي!",
+    "shaped": "!ﻲﻔﻌﺿ ﺔﻄﻘﻧ"
+  },
+  {
+    "address": "0x1CAB66",
+    "translation": "أعرف هذه الحيلة!",
+    "shaped": "!ﺔﻠﻴﺤﻟﺍ ﻩﺬﻫ ﻑﺮﻋﺃ"
+  },
+  {
+    "address": "0x1CAB7A",
+    "translation": "ركلاتك الطائرة",
+    "shaped": "ﺓﺮﺋﺎﻄﻟﺍ ﻚﺗﻼﻛﺭ"
+  },
+  {
+    "address": "0x1CAB89",
+    "translation": "تافهة جداً!",
+    "shaped": "!ﺍﺪﺟ ﺔﻬﻓﺎﺗ"
+  },
+  {
+    "address": "0x1CAB94",
+    "translation": "هذا صار مملاً",
+    "shaped": "ﻼﻤﻣ ﺭﺎﺻ ﺍﺬﻫ"
+  },
+  {
+    "address": "0x1CABA4",
+    "translation": "حقاً...",
+    "shaped": "...ﺎﻘﺣ"
+  },
+  {
+    "address": "0x1CABB4",
+    "translation": "أستطيع القتال",
+    "shaped": "ﻝﺎﺘﻘﻟﺍ ﻊﻴﻄﺘﺳﺃ"
+  },
+  {
+    "address": "0x1CABC0",
+    "translation": "بأسلوبك أيضاً...",
+    "shaped": "...ﺎﻀﻳﺃ ﻚﺑﻮﻠﺳﺄﺑ"
+  },
+  {
+    "address": "0x1CABCE",
+    "translation": "سأقضي",
+    "shaped": "ﻲﻀﻗﺄﺳ"
+  },
+  {
+    "address": "0x1CABD8",
+    "translation": "عليك تماماً!",
+    "shaped": "!ﺎﻣﺎﻤﺗ ﻚﻴﻠﻋ"
+  },
+  {
+    "address": "0x1CABE4",
+    "translation": "ماذا تنوي",
+    "shaped": "ﻱﻮﻨﺗ ﺍﺫﺎﻣ"
+  },
+  {
+    "address": "0x1CABED",
+    "translation": "أن تفعل؟",
+    "shaped": "؟ﻞﻌﻔﺗ ﻥﺃ"
+  },
+  {
+    "address": "0x1CABFA",
+    "translation": "آسف بطيء جدا!",
+    "shaped": "!ﺍﺪﺟ ﺀﻲﻄﺑ ﻒﺳﺁ"
+  },
+  {
+    "address": "0x1CAC0C",
+    "translation": "إلى الأعلى!",
+    "shaped": "!ﻰﻠﻋﻷﺍ ﻰﻟﺇ"
+  },
+  {
+    "address": "0x1CAC18",
+    "translation": "ضربة سفلية!",
+    "shaped": "!ﺔﻴﻠﻔﺳ ﺔﺑﺮﺿ"
+  },
+  {
+    "address": "0x1CAC22",
+    "translation": "تباً! أخطأتني!",
+    "shaped": "!ﻲﻨﺗﺄﻄﺧﺃ !ﺎﺒﺗ"
+  },
+  {
+    "address": "0x1CAC32",
+    "translation": "ضربة علوية!",
+    "shaped": "!ﺔﻳﻮﻠﻋ ﺔﺑﺮﺿ"
+  },
+  {
+    "address": "0x1CAC3C",
+    "translation": "أيها الضعيف!",
+    "shaped": "!ﻒﻴﻌﻀﻟﺍ ﺎﻬﻳﺃ"
+  },
+  {
+    "address": "0x1CAC46",
+    "translation": "هيا بنا!",
+    "shaped": "!ﺎﻨﺑ ﺎﻴﻫ"
+  },
+  {
+    "address": "0x1CAC50",
+    "translation": "نازل!",
+    "shaped": "!ﻝﺯﺎﻧ"
+  },
+  {
+    "address": "0x1CAC5E",
+    "translation": "لقد نلت مني",
+    "shaped": "ﻲﻨﻣ ﺖﻠﻧ ﺪﻘﻟ"
+  },
+  {
+    "address": "0x1CAC69",
+    "translation": "فهمته!@#",
+    "shaped": "#@!ﻪﺘﻤﻬﻓ"
+  },
+  {
+    "address": "0x1CAC7A",
+    "translation": "هذه الحركة",
+    "shaped": "ﺔﻛﺮﺤﻟﺍ ﻩﺬﻫ"
+  },
+  {
+    "address": "0x1CAC87",
+    "translation": "بلا فائدة...",
+    "shaped": "...ﺓﺪﺋﺎﻓ ﻼﺑ"
+  },
+  {
+    "address": "0x1CAC94",
+    "translation": "انتبه!",
+    "shaped": "!ﻪﺒﺘﻧﺍ"
+  },
+  {
+    "address": "0x1CACA4",
+    "translation": "خطتك الفاشلة",
+    "shaped": "ﺔﻠﺷﺎﻔﻟﺍ ﻚﺘﻄﺧ"
+  },
+  {
+    "address": "0x1CACB2",
+    "translation": "تحتاج تدريباً!",
+    "shaped": "!ﺎﺒﻳﺭﺪﺗ ﺝﺎﺘﺤﺗ"
+  },
+  {
+    "address": "0x1CACC0",
+    "translation": "اغرب عني!",
+    "shaped": "!ﻲﻨﻋ ﺏﺮﻏﺍ"
+  },
+  {
+    "address": "0x1CACCC",
+    "translation": "أيها القارض القذر!",
+    "shaped": "!ﺭﺬﻘﻟﺍ ﺽﺭﺎﻘﻟﺍ ﺎﻬﻳﺃ"
+  },
+  {
+    "address": "0x1CACDC",
+    "translation": "مهلاً؟",
+    "shaped": "؟ﻼﻬﻣ"
+  },
+  {
+    "address": "0x1CACE4",
+    "translation": "في وجهك!",
+    "shaped": "!ﻚﻬﺟﻭ ﻲﻓ"
+  },
+  {
+    "address": "0x1CACF2",
+    "translation": "امضغ هذا!",
+    "shaped": "!ﺍﺬﻫ ﻎﻀﻣﺍ"
+  },
+  {
+    "address": "0x1CAD02",
+    "translation": "آيااا!@#",
+    "shaped": "#@!ﺍﺍﺎﻳﺁ"
+  },
+  {
+    "address": "0x1CAD0C",
+    "translation": "!@#؟@!",
+    "shaped": "!@؟#@!"
+  },
+  {
+    "address": "0x1CAD16",
+    "translation": "انطلق!",
+    "shaped": "!ﻖﻠﻄﻧﺍ"
+  },
+  {
+    "address": "0x1CAD24",
+    "translation": "هاجمه يا ولد!",
+    "shaped": "!ﺪﻟﻭ ﺎﻳ ﻪﻤﺟﺎﻫ"
+  },
+  {
+    "address": "0x1CAD32",
+    "translation": "آه هأنت هنا!",
+    "shaped": "!ﺎﻨﻫ ﺖﻧﺄﻫ ﻩﺁ"
+  },
+  {
+    "address": "0x1CAD46",
+    "translation": "عمل رائع!",
+    "shaped": "!ﻊﺋﺍﺭ ﻞﻤﻋ"
+  },
+  {
+    "address": "0x1CAD52",
+    "translation": "إيييك!",
+    "shaped": "!ﻚﻴﻴﻳﺇ"
+  },
+  {
+    "address": "0x1CAD5A",
+    "translation": "أخي العزيز؟!",
+    "shaped": "!؟ﺰﻳﺰﻌﻟﺍ ﻲﺧﺃ"
+  },
+  {
+    "address": "0x1CAD68",
+    "translation": "أوووغ؟@!#؟",
+    "shaped": "؟#!@؟ﻍﻭﻭﻭﺃ"
+  },
+  {
+    "address": "0x1CAD74",
+    "translation": "أيها الأحمق",
+    "shaped": "ﻖﻤﺣﻷﺍ ﺎﻬﻳﺃ"
+  },
+  {
+    "address": "0x1CAD7D",
+    "translation": "أيها البشري!",
+    "shaped": "!ﻱﺮﺸﺒﻟﺍ ﺎﻬﻳﺃ"
+  },
+  {
+    "address": "0x1CAD88",
+    "translation": "آه خل رات!",
+    "shaped": "!ﺕﺍﺭ ﻞﺧ ﻩﺁ"
+  },
+  {
+    "address": "0x1CAD9A",
+    "translation": "رات-رات؟",
+    "shaped": "؟ﺕﺍﺭ-ﺕﺍﺭ"
+  },
+  {
+    "address": "0x1CADA8",
+    "translation": "غرااااه!",
+    "shaped": "!ﻩﺍﺍﺍﺍﺮﻏ"
+  },
+  {
+    "address": "0x1CADB4",
+    "translation": "خل خل!",
+    "shaped": "!ﻞﺧ ﻞﺧ"
+  },
+  {
+    "address": "0x1CADC4",
+    "translation": "أوووغاه؟",
+    "shaped": "؟ﻩﺎﻏﻭﻭﻭﺃ"
+  },
+  {
+    "address": "0x1CADD0",
+    "translation": "اتركني",
+    "shaped": "ﻲﻨﻛﺮﺗﺍ"
+  },
+  {
+    "address": "0x1CADD8",
+    "translation": "أيها الوحش!",
+    "shaped": "!ﺶﺣﻮﻟﺍ ﺎﻬﻳﺃ"
+  },
+  {
+    "address": "0x1CADE4",
+    "translation": "ذاك ليس موعدا!",
+    "shaped": "!ﺍﺪﻋﻮﻣ ﺲﻴﻟ ﻙﺍﺫ"
+  },
+  {
+    "address": "0x1CADF6",
+    "translation": "خلف ظهري؟",
+    "shaped": "؟ﻱﺮﻬﻇ ﻒﻠﺧ"
+  },
+  {
+    "address": "0x1CAE08",
+    "translation": "هيا بنا!",
+    "shaped": "!ﺎﻨﺑ ﺎﻴﻫ"
+  },
+  {
+    "address": "0x1CAE12",
+    "translation": "لمسة نسائية!",
+    "shaped": "!ﺔﻴﺋﺎﺴﻧ ﺔﺴﻤﻟ"
+  },
+  {
+    "address": "0x1CAE24",
+    "translation": "أوه أجل!",
+    "shaped": "!ﻞﺟﺃ ﻩﻭﺃ"
+  },
+  {
+    "address": "0x1CAE30",
+    "translation": "مهلاً أنا",
+    "shaped": "ﺎﻧﺃ ﻼﻬﻣ"
+  },
+  {
+    "address": "0x1CAE39",
+    "translation": "رقيق!",
+    "shaped": "!ﻖﻴﻗﺭ"
+  },
+  {
+    "address": "0x1CAE42",
+    "translation": "لا تلمسني!",
+    "shaped": "!ﻲﻨﺴﻤﻠﺗ ﻻ"
+  },
+  {
+    "address": "0x1CAE54",
+    "translation": "توقفي يا أختي!",
+    "shaped": "!ﻲﺘﺧﺃ ﺎﻳ ﻲﻔﻗﻮﺗ"
+  },
+  {
+    "address": "0x1CAE66",
+    "translation": "مهلاً؟",
+    "shaped": "؟ﻼﻬﻣ"
+  },
+  {
+    "address": "0x1CAE6E",
+    "translation": "إيييك! فأر مقرف!",
+    "shaped": "!ﻑﺮﻘﻣ ﺭﺄﻓ !ﻚﻴﻴﻳﺇ"
+  },
+  {
+    "address": "0x1CAE84",
+    "translation": "ليس قريبا جدا",
+    "shaped": "ﺍﺪﺟ ﺎﺒﻳﺮﻗ ﺲﻴﻟ"
+  },
+  {
+    "address": "0x1CAE93",
+    "translation": "يا صديقي الولد!",
+    "shaped": "!ﺪﻟﻮﻟﺍ ﻲﻘﻳﺪﺻ ﺎﻳ"
+  },
+  {
+    "address": "0x1CAEA0",
+    "translation": "اكنسني",
+    "shaped": "ﻲﻨﺴﻨﻛﺍ"
+  },
+  {
+    "address": "0x1CAEAD",
+    "translation": "قدمي؟",
+    "shaped": "؟ﻲﻣﺪﻗ"
+  },
+  {
+    "address": "0x1CAEBA",
+    "translation": "آياااا؟",
+    "shaped": "؟ﺍﺍﺍﺎﻳﺁ"
+  },
+  {
+    "address": "0x1CAEC4",
+    "translation": "من أخبرك!@؟#!",
+    "shaped": "!#؟@!ﻙﺮﺒﺧﺃ ﻦﻣ"
+  },
+  {
+    "address": "0x1CAED8",
+    "translation": "آه يا لها من",
+    "shaped": "ﻦﻣ ﺎﻬﻟ ﺎﻳ ﻩﺁ"
+  },
+  {
+    "address": "0x1CAEE0",
+    "translation": "متوقع",
+    "shaped": "ﻊﻗﻮﺘﻣ"
+  },
+  {
+    "address": "0x1CAEF0",
+    "translation": "أوه أنت",
+    "shaped": "ﺖﻧﺃ ﻩﻭﺃ"
+  },
+  {
+    "address": "0x1CAEFB",
+    "translation": "ممل جدا",
+    "shaped": "ﺍﺪﺟ ﻞﻤﻣ"
+  },
+  {
+    "address": "0x1CAF0A",
+    "translation": "غوااااه؟!",
+    "shaped": "!؟ﻩﺍﺍﺍﺍﻮﻏ"
+  },
+  {
+    "address": "0x1CAF14",
+    "translation": "السقوط من خلال!",
+    "shaped": "!ﻝﻼﺧ ﻦﻣ ﻁﻮﻘﺴﻟﺍ"
+  },
+  {
+    "address": "0x1CAF26",
+    "translation": "بيكا!",
+    "shaped": "!ﺎﻜﻴﺑ"
+  },
+  {
+    "address": "0x1CAF30",
+    "translation": "أيها الوحش@#!",
+    "shaped": "!#@ﺶﺣﻮﻟﺍ ﺎﻬﻳﺃ"
+  },
+  {
+    "address": "0x1CAF3C",
+    "translation": "(",
+    "shaped": "("
+  },
+  {
+    "address": "0x1CAF44",
+    "translation": "(",
+    "shaped": "("
+  },
+  {
+    "address": "0x1CAF4C",
+    "translation": "هل يمكنك",
+    "shaped": "ﻚﻨﻜﻤﻳ ﻞﻫ"
+  },
+  {
+    "address": "0x1CAF5A",
+    "translation": "تحمل الحرارة؟",
+    "shaped": "؟ﺓﺭﺍﺮﺤﻟﺍ ﻞﻤﺤﺗ"
+  },
+  {
+    "address": "0x1CAF6A",
+    "translation": "أنت مطرود!",
+    "shaped": "!ﺩﻭﺮﻄﻣ ﺖﻧﺃ"
+  },
+  {
+    "address": "0x1CAF7A",
+    "translation": "النار والماء",
+    "shaped": "ﺀﺎﻤﻟﺍﻭ ﺭﺎﻨﻟﺍ"
+  },
+  {
+    "address": "0x1CAF88",
+    "translation": "اتحدوا!",
+    "shaped": "!ﺍﻭﺪﺤﺗﺍ"
+  },
+  {
+    "address": "0x1CAF90",
+    "translation": "لا تكن ذكيا",
+    "shaped": "ﺎﻴﻛﺫ ﻦﻜﺗ ﻻ"
+  },
+  {
+    "address": "0x1CAF9F",
+    "translation": "معي الآن!",
+    "shaped": "!ﻥﻵﺍ ﻲﻌﻣ"
+  },
+  {
+    "address": "0x1CAFAC",
+    "translation": "هيا بنا!",
+    "shaped": "!ﺎﻨﺑ ﺎﻴﻫ"
+  },
+  {
+    "address": "0x1CAFB6",
+    "translation": "كيف هي",
+    "shaped": "ﻲﻫ ﻒﻴﻛ"
+  },
+  {
+    "address": "0x1CAFC3",
+    "translation": "سرعة بديهة؟",
+    "shaped": "؟ﺔﻬﻳﺪﺑ ﺔﻋﺮﺳ"
+  },
+  {
+    "address": "0x1CAFCE",
+    "translation": "حافظ على",
+    "shaped": "ﻰﻠﻋ ﻆﻓﺎﺣ"
+  },
+  {
+    "address": "0x1CAFD8",
+    "translation": "مسافتك!",
+    "shaped": "!ﻚﺘﻓﺎﺴﻣ"
+  },
+  {
+    "address": "0x1CAFE4",
+    "translation": "كنغ-فوك",
+    "shaped": "ﻙﻮﻓ-ﻎﻨﻛ"
+  },
+  {
+    "address": "0x1CAFF1",
+    "translation": "هذا جيد",
+    "shaped": "ﺪﻴﺟ ﺍﺬﻫ"
+  },
+  {
+    "address": "0x1CAFFE",
+    "translation": "أنا في كل مكان",
+    "shaped": "ﻥﺎﻜﻣ ﻞﻛ ﻲﻓ ﺎﻧﺃ"
+  },
+  {
+    "address": "0x1CB012",
+    "translation": "شكرا على",
+    "shaped": "ﻰﻠﻋ ﺍﺮﻜﺷ"
+  },
+  {
+    "address": "0x1CB021",
+    "translation": "الدرس يا صديقي!",
+    "shaped": "!ﻲﻘﻳﺪﺻ ﺎﻳ ﺱﺭﺪﻟﺍ"
+  },
+  {
+    "address": "0x1CB030",
+    "translation": "يؤسفني",
+    "shaped": "ﻲﻨﻔﺳﺆﻳ"
+  },
+  {
+    "address": "0x1CB039",
+    "translation": "أن أراك",
+    "shaped": "ﻙﺍﺭﺃ ﻥﺃ"
+  },
+  {
+    "address": "0x1CB041",
+    "translation": "تستسلم!",
+    "shaped": "!ﻢﻠﺴﺘﺴﺗ"
+  },
+  {
+    "address": "0x1CB04C",
+    "translation": "هيه ادخر",
+    "shaped": "ﺮﺧﺩﺍ ﻪﻴﻫ"
+  },
+  {
+    "address": "0x1CB05B",
+    "translation": "حركاتك المتصنعة",
+    "shaped": "ﺔﻌﻨﺼﺘﻤﻟﺍ ﻚﺗﺎﻛﺮﺣ"
+  },
+  {
+    "address": "0x1CB06C",
+    "translation": "أصبتني!",
+    "shaped": "!ﻲﻨﺘﺒﺻﺃ"
+  },
+  {
+    "address": "0x1CB07E",
+    "translation": "احصل على هذا الفأر",
+    "shaped": "ﺭﺄﻔﻟﺍ ﺍﺬﻫ ﻰﻠﻋ ﻞﺼﺣﺍ"
+  },
+  {
+    "address": "0x1CB08B",
+    "translation": "من على ظهري!",
+    "shaped": "!ﻱﺮﻬﻇ ﻰﻠﻋ ﻦﻣ"
+  },
+  {
+    "address": "0x1CB09A",
+    "translation": "وقتك",
+    "shaped": "ﻚﺘﻗﻭ"
+  },
+  {
+    "address": "0x1CB0A7",
+    "translation": "ينفد!",
+    "shaped": "!ﺪﻔﻨﻳ"
+  },
+  {
+    "address": "0x1CB0B6",
+    "translation": "هيا بنا!",
+    "shaped": "!ﺎﻨﺑ ﺎﻴﻫ"
+  },
+  {
+    "address": "0x1CB0C0",
+    "translation": "تعال وخذني!",
+    "shaped": "!ﻲﻧﺬﺧﻭ ﻝﺎﻌﺗ"
+  },
+  {
+    "address": "0x1CB0D2",
+    "translation": "لا تلعب ألعابا",
+    "shaped": "ﺎﺑﺎﻌﻟﺃ ﺐﻌﻠﺗ ﻻ"
+  },
+  {
+    "address": "0x1CB0E3",
+    "translation": "معي!",
+    "shaped": "!ﻲﻌﻣ"
+  },
+  {
+    "address": "0x1CB0EE",
+    "translation": "هل ستدعها",
+    "shaped": "ﺎﻬﻋﺪﺘﺳ ﻞﻫ"
+  },
+  {
+    "address": "0x1CB0F8",
+    "translation": "تغرق؟",
+    "shaped": "؟ﻕﺮﻐﺗ"
+  },
+  {
+    "address": "0x1CB104",
+    "translation": "تباً... لاااا!",
+    "shaped": "!ﺍﺍﺍﻻ ...ﺎﺒﺗ"
+  },
+  {
+    "address": "0x1CB114",
+    "translation": "أشعر بالأسف",
+    "shaped": "ﻒﺳﻷﺎﺑ ﺮﻌﺷﺃ"
+  },
+  {
+    "address": "0x1CB121",
+    "translation": "من أجلك",
+    "shaped": "ﻚﻠﺟﺃ ﻦﻣ"
+  },
+  {
+    "address": "0x1CB12E",
+    "translation": "آووتش!",
+    "shaped": "!ﺶﺗﻭﻭﺁ"
+  },
+  {
+    "address": "0x1CB136",
+    "translation": "ها أنت ذا!",
+    "shaped": "!ﺍﺫ ﺖﻧﺃ ﺎﻫ"
+  },
+  {
+    "address": "0x1CB14A",
+    "translation": "ما هذا بحق السماء؟",
+    "shaped": "؟ﺀﺎﻤﺴﻟﺍ ﻖﺤﺑ ﺍﺬﻫ ﺎﻣ"
+  },
+  {
+    "address": "0x1CB15A",
+    "translation": "لابد أنك أنت",
+    "shaped": "ﺖﻧﺃ ﻚﻧﺃ ﺪﺑﻻ"
+  },
+  {
+    "address": "0x1CB16A",
+    "translation": "المختار",
+    "shaped": "ﺭﺎﺘﺨﻤﻟﺍ"
+  },
+  {
+    "address": "0x1CB17A",
+    "translation": "من؟ مهلاً هل",
+    "shaped": "ﻞﻫ ﻼﻬﻣ ؟ﻦﻣ"
+  },
+  {
+    "address": "0x1CB188",
+    "translation": "أعرفكِ؟",
+    "shaped": "؟ﻚﻓﺮﻋﺃ"
+  },
+  {
+    "address": "0x1CB196",
+    "translation": "كنت",
+    "shaped": "ﺖﻨﻛ"
+  },
+  {
+    "address": "0x1CB1A2",
+    "translation": "بانتظارك",
+    "shaped": "ﻙﺭﺎﻈﺘﻧﺎﺑ"
+  },
+  {
+    "address": "0x1CB1B2",
+    "translation": "أنا الجنرال أليسا",
+    "shaped": "ﺎﺴﻴﻟﺃ ﻝﺍﺮﻨﺠﻟﺍ ﺎﻧﺃ"
+  },
+  {
+    "address": "0x1CB1C5",
+    "translation": "سايان. ما اسمك؟",
+    "shaped": "؟ﻚﻤﺳﺍ ﺎﻣ .ﻥﺎﻳﺎﺳ"
+  },
+  {
+    "address": "0x1CB1D8",
+    "translation": "سكتش تيرنر",
+    "shaped": "ﺮﻧﺮﻴﺗ ﺶﺘﻜﺳ"
+  },
+  {
+    "address": "0x1CB1E9",
+    "translation": "لحظة واحدة!",
+    "shaped": "!ﺓﺪﺣﺍﻭ ﺔﻈﺤﻟ"
+  },
+  {
+    "address": "0x1CB1FA",
+    "translation": "سكتش؟",
+    "shaped": "؟ﺶﺘﻜﺳ"
+  },
+  {
+    "address": "0x1CB206",
+    "translation": "حسناً يا سكتش هذه",
+    "shaped": "ﻩﺬﻫ ﺶﺘﻜﺳ ﺎﻳ ﺎﻨﺴﺣ"
+  },
+  {
+    "address": "0x1CB219",
+    "translation": "مهمة مصيرية",
+    "shaped": "ﺔﻳﺮﻴﺼﻣ ﺔﻤﻬﻣ"
+  },
+  {
+    "address": "0x1CB230",
+    "translation": "أنا داخل قصتي",
+    "shaped": "ﻲﺘﺼﻗ ﻞﺧﺍﺩ ﺎﻧﺃ"
+  },
+  {
+    "address": "0x1CB23E",
+    "translation": "المصورة",
+    "shaped": "ﺓﺭﻮﺼﻤﻟﺍ"
+  },
+  {
+    "address": "0x1CB249",
+    "translation": "لاااااا!",
+    "shaped": "!ﺍﺍﺍﺍﺍﻻ"
+  },
+  {
+    "address": "0x1CB256",
+    "translation": "عفواً ماذا قلت؟",
+    "shaped": "؟ﺖﻠﻗ ﺍﺫﺎﻣ ﺍﻮﻔﻋ"
+  },
+  {
+    "address": "0x1CB26A",
+    "translation": "أليسا لست",
+    "shaped": "ﺖﺴﻟ ﺎﺴﻴﻟﺃ"
+  },
+  {
+    "address": "0x1CB27A",
+    "translation": "بطلكِ الخارق!",
+    "shaped": "!ﻕﺭﺎﺨﻟﺍ ﻚﻠﻄﺑ"
+  },
+  {
+    "address": "0x1CB28C",
+    "translation": "اهدأ! لا وقت",
+    "shaped": "ﺖﻗﻭ ﻻ !ﺃﺪﻫﺍ"
+  },
+  {
+    "address": "0x1CB2A2",
+    "translation": "لنضيعه",
+    "shaped": "ﻪﻌﻴﻀﻨﻟ"
+  },
+  {
+    "address": "0x1CB2B6",
+    "translation": "أمامك",
+    "shaped": "ﻚﻣﺎﻣﺃ"
+  },
+  {
+    "address": "0x1CB2C1",
+    "translation": "مهمة لتنجزها",
+    "shaped": "ﺎﻫﺰﺠﻨﺘﻟ ﺔﻤﻬﻣ"
+  },
+  {
+    "address": "0x1CB2CE",
+    "translation": "مهمة؟ عن ماذا",
+    "shaped": "ﺍﺫﺎﻣ ﻦﻋ ؟ﺔﻤﻬﻣ"
+  },
+  {
+    "address": "0x1CB2E2",
+    "translation": "تتحدثين؟",
+    "shaped": "؟ﻦﻴﺛﺪﺤﺘﺗ"
+  },
+  {
+    "address": "0x1CB2F4",
+    "translation": "هذا كل شيء الآن",
+    "shaped": "ﻥﻵﺍ ﺀﻲﺷ ﻞﻛ ﺍﺬﻫ"
+  },
+  {
+    "address": "0x1CB307",
+    "translation": "سأبقى على اتصال",
+    "shaped": "ﻝﺎﺼﺗﺍ ﻰﻠﻋ ﻰﻘﺑﺄﺳ"
+  },
+  {
+    "address": "0x1CB31E",
+    "translation": "هذا جنون!",
+    "shaped": "!ﻥﻮﻨﺟ ﺍﺬﻫ"
+  },
+  {
+    "address": "0x1CB332",
+    "translation": "قد تحتاج بعض",
+    "shaped": "ﺾﻌﺑ ﺝﺎﺘﺤﺗ ﺪﻗ"
+  },
+  {
+    "address": "0x1CB344",
+    "translation": "هذه الأدوات",
+    "shaped": "ﺕﺍﻭﺩﻷﺍ ﻩﺬﻫ"
+  },
+  {
+    "address": "0x1CB358",
+    "translation": "حظاً موفقاً!",
+    "shaped": "!ﺎﻘﻓﻮﻣ ﺎﻈﺣ"
+  },
+  {
+    "address": "0x1CB364",
+    "translation": "أجل حسناً",
+    "shaped": "ﺎﻨﺴﺣ ﻞﺟﺃ"
+  },
+  {
+    "address": "0x1CB374",
+    "translation": "تحرك بسرعة",
+    "shaped": "ﺔﻋﺮﺴﺑ ﻙﺮﺤﺗ"
+  },
+  {
+    "address": "0x1CB382",
+    "translation": "يا تيرنر!",
+    "shaped": "!ﺮﻧﺮﻴﺗ ﺎﻳ"
+  },
+  {
+    "address": "0x1CB38C",
+    "translation": "أنا ضعيف جداً",
+    "shaped": "ﺍﺪﺟ ﻒﻴﻌﺿ ﺎﻧﺃ"
+  },
+  {
+    "address": "0x1CB39A",
+    "translation": "يا رجل",
+    "shaped": "ﻞﺟﺭ ﺎﻳ"
+  },
+  {
+    "address": "0x1CB3A2",
+    "translation": "قيد",
+    "shaped": "ﺪﻴﻗ"
+  },
+  {
+    "address": "0x1CB3AA",
+    "translation": "التقدم",
+    "shaped": "ﻡﺪﻘﺘﻟﺍ"
+  },
+  {
+    "address": "0x1CB3B3",
+    "translation": "5 يونيو 1995",
+    "shaped": "1995 ﻮﻴﻧﻮﻳ 5"
+  },
+  {
+    "address": "0x1CB3C0",
+    "translation": "سيجا!",
+    "shaped": "!ﺎﺠﻴﺳ"
+  },
+  {
+    "address": "0x1CB3C8",
+    "translation": "طاقة",
+    "shaped": "ﺔﻗﺎﻃ"
+  },
+  {
+    "address": "0x1CB3CE",
+    "translation": "البطل",
+    "shaped": "ﻞﻄﺒﻟﺍ"
+  },
+  {
+    "address": "0x1CB3D3",
+    "translation": "الخارق",
+    "shaped": "ﻕﺭﺎﺨﻟﺍ"
+  },
+  {
+    "address": "0x1CB3DA",
+    "translation": "التطوير",
+    "shaped": "ﺮﻳﻮﻄﺘﻟﺍ"
+  },
+  {
+    "address": "0x1CB3E4",
+    "translation": "النتيجة",
+    "shaped": "ﺔﺠﻴﺘﻨﻟﺍ"
+  },
+  {
+    "address": "0x1CB3EC",
+    "translation": "مجموعات × 100",
+    "shaped": "100 × ﺕﺎﻋﻮﻤﺠﻣ"
+  },
+  {
+    "address": "0x1CB3FA",
+    "translation": "المجموع",
+    "shaped": "ﻉﻮﻤﺠﻤﻟﺍ"
+  },
+  {
+    "address": "0x1CB402",
+    "translation": "النهايات × 100",
+    "shaped": "100 × ﺕﺎﻳﺎﻬﻨﻟﺍ"
+  },
+  {
+    "address": "0x1CB412",
+    "translation": "\"ليلة",
+    "shaped": "ﺔﻠﻴﻟ\""
+  },
+  {
+    "address": "0x1CB420",
+    "translation": "المتحولين\"",
+    "shaped": "\"ﻦﻴﻟﻮﺤﺘﻤﻟﺍ"
+  },
+  {
+    "address": "0x1CB42A",
+    "translation": "\"مرحباً بك",
+    "shaped": "ﻚﺑ ﺎﺒﺣﺮﻣ\""
+  },
+  {
+    "address": "0x1CB436",
+    "translation": "في المعبد\"",
+    "shaped": "\"ﺪﺒﻌﻤﻟﺍ ﻲﻓ"
+  },
+  {
+    "address": "0x1CB444",
+    "translation": "\"لعنة",
+    "shaped": "ﺔﻨﻌﻟ\""
+  },
+  {
+    "address": "0x1CB452",
+    "translation": "سفن الموتى\"",
+    "shaped": "\"ﻰﺗﻮﻤﻟﺍ ﻦﻔﺳ"
+  }
+]
